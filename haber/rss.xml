@@ -7,7 +7,21 @@
 <description>Yapay zekâ, teknoloji, siber güvenlik ve dijital dünyanın haberleri her gün: iki kaynakla doğrulanmış olgular, ayrı Corvus bakışı ve haftalık sayı.</description>
 <language>tr-TR</language>
 <item>
-<title>WhatsApp bire bir sohbetlere kuantum sonrası katman ekliyor</title>
+<title>Google, Debian’ın anacron paketinde root arka kapısı buldu</title>
+<link>https://corvuscollective.co/haber/gunluk/google-debian-anacron-root-arka-kapisi/</link>
+<guid isPermaLink="true">https://corvuscollective.co/haber/gunluk/google-debian-anacron-root-arka-kapisi/</guid>
+<pubDate>Sun, 27 Dec 2026 10:16:00 GMT</pubDate>
+<description>Google araştırmacısı, Debian’ın anacron paketinde yerel erişimi olan birinin root yetkisiyle yük çalıştırmasına izin veren bir arka kapı bildirdi; Ubuntu 26.10 da etkilendi.</description>
+</item>
+<item>
+<title>Nexi’de veri ihlali: kart bilgileri ve bazı CVV kodları çalındı</title>
+<link>https://corvuscollective.co/haber/gunluk/nexi-veri-ihlali-kart-bilgileri-bazi-cvv-kodlari/</link>
+<guid isPermaLink="true">https://corvuscollective.co/haber/gunluk/nexi-veri-ihlali-kart-bilgileri-bazi-cvv-kodlari/</guid>
+<pubDate>Sun, 27 Dec 2026 10:16:00 GMT</pubDate>
+<description>Nexi, 10 Aralık 2026’da fark ettiği yetkisiz erişimde kart bilgileri dahil ödeme işlem verilerinin ve sınırlı sayıda CVV kodunun çalındığını açıkladı.</description>
+</item>
+<item>
+<title>WhatsApp bire bir sohbetlere kuantum sonrası şifreleme katmanı ekliyor</title>
 <link>https://corvuscollective.co/haber/gunluk/whatsapp-bire-bir-sohbetlere-kuantum-sonrasi-katman/</link>
 <guid isPermaLink="true">https://corvuscollective.co/haber/gunluk/whatsapp-bire-bir-sohbetlere-kuantum-sonrasi-katman/</guid>
 <pubDate>Sat, 26 Dec 2026 09:44:00 GMT</pubDate>

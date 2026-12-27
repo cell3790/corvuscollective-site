@@ -7,7 +7,21 @@
 <description>News from AI, technology, cybersecurity and the digital world every day: facts checked against two sources, a separate Corvus view and a weekly issue.</description>
 <language>en</language>
 <item>
-<title>WhatsApp adds a post-quantum layer to one-to-one chats</title>
+<title>Google finds a root backdoor hidden in Debian’s anacron package</title>
+<link>https://corvuscollective.co/en/news/daily/google-finds-root-backdoor-in-debian-anacron/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/google-finds-root-backdoor-in-debian-anacron/</guid>
+<pubDate>Sun, 27 Dec 2026 10:16:00 GMT</pubDate>
+<description>A Google researcher disclosed a root-level backdoor hiding inside Debian’s anacron; a user with local access can execute a payload with root rights, and Ubuntu 26.10 is affected as well.</description>
+</item>
+<item>
+<title>Nexi data breach: stolen card data includes some CVV codes</title>
+<link>https://corvuscollective.co/en/news/daily/nexi-data-breach-card-details-some-cvv-codes/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/nexi-data-breach-card-details-some-cvv-codes/</guid>
+<pubDate>Sun, 27 Dec 2026 10:16:00 GMT</pubDate>
+<description>Nexi says attackers got into its systems, which it noticed on 10 December 2026, and stole card details and payment transaction data, plus CVV codes for a small subset of those affected.</description>
+</item>
+<item>
+<title>WhatsApp adds a post-quantum encryption layer to one-to-one chats</title>
 <link>https://corvuscollective.co/en/news/daily/whatsapp-adds-post-quantum-layer-to-one-to-one-chats/</link>
 <guid isPermaLink="true">https://corvuscollective.co/en/news/daily/whatsapp-adds-post-quantum-layer-to-one-to-one-chats/</guid>
 <pubDate>Sat, 26 Dec 2026 09:44:00 GMT</pubDate>

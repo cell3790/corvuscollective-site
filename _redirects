@@ -1,0 +1,5 @@
+# corvuscollective.co · yönlendirmeler (22 Kasım 2026)
+# Eski site tek sayfaydı; çapalar (#guard gibi) ve sorgular sunucuya gelmez, onlar için kural gerekmez.
+# www -> çıplak alan adı yönlendirmesini Netlify alan adı ayarı yapıyor; burada yok.
+# Eski site haritası adresi Search Console'da kayıtlı olabilir: yeni site haritasına.
+/sitemap.xml   /sitemap-index.xml   301

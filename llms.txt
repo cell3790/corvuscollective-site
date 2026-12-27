@@ -16,6 +16,11 @@
 
 ## Rehberler
 - [Bütün rehberler](https://corvuscollective.co/haber/rehber/)
+- [ChatGPT nasıl kullanılır? İlk sohbetten dosyaya](https://corvuscollective.co/haber/rehber/chatgpt-nasil-kullanilir/): ChatGPT nasıl kullanılır: ilk sohbet, hesapsız deneme, Türkçe menü, web araması, dosya yükleme ve sohbet paylaşma adımları. 26 Aralık 2026 tarihli.
+- [Metni Türkçe sese çevirme: doğal seslendirme](https://corvuscollective.co/haber/rehber/metni-turkce-sese-cevirme/): Metni doğal Türkçe sese çevirme adımları: ses seçimi, vurgu, duraklama, sayı ve kısaltma okutma, ücretsiz planlarda ticari kullanım koşulları.
+- [Sora kapandı: Veo, Kling ve Runway arasında seçim](https://corvuscollective.co/haber/rehber/sora-alternatifi-video-yapay-zeka/): Sora kapandı, yerine ne kullanılır? Veo, Kling ve Runway'in süre, ses, kredi ve kullanım izni farkları; bir dakikalık video için kredi hesabı.
+- [Suno ile şarkı yapma: sözden bitmiş parçaya](https://corvuscollective.co/haber/rehber/suno-ile-sarki-yapma/): Suno'da kendi Türkçe sözünüzle şarkı yapma adımları, hazır komutlar, telaffuz düzeltme, parçayı uzatma ve ücretsiz planın ticari kullanım sınırı.
+- [Ücretsiz görsel üreten yapay zekâlar: hangisi ne verir?](https://corvuscollective.co/haber/rehber/ucretsiz-gorsel-ureten-yapay-zeka/): Ücretsiz görsel üreten yapay zekâ araçlarının günlük hakkı, indirme boyutu ve kullanım izni. Kaynaklarıyla, 26 Aralık 2026 tarihli karşılaştırma.
 - [ChatGPT, Claude, Gemini: hangi iş için hangisi?](https://corvuscollective.co/haber/rehber/chatgpt-claude-gemini-hangisi/): ChatGPT, Claude ve Gemini arasında seçim: ücretsiz sınırlar, uzun belge, Türkçe metin, kod ve Google hesabı için kıyas tablosu ve adil deneme yöntemi.
 - [ChatGPT ile Excel formülü yazdırma: adım adım](https://corvuscollective.co/haber/rehber/chatgpt-excel-formulu-yazdirma/): ChatGPT ile Excel formülü yazdırma: tabloyu tarif eden hazır komut, Türkçe işlev adları, noktalı virgül ayracı, #AD? hatası ve sonucu sınama yolları.
 - [ChatGPT ile CV hazırlama: ilana uygun, abartısız](https://corvuscollective.co/haber/rehber/chatgpt-ile-cv-hazirlama/): ChatGPT ile CV hazırlama adım adım: bilgi formu, ilan analizi, başarı cümleleri, ATS kontrolü ve uydurma bilgiyi yakalayan kopyalanabilir komutlar.
@@ -32,7 +37,9 @@
 - [ChatGPT, Gemini ve Claude: eğitimi kapatma ve saklama süresi](https://corvuscollective.co/haber/rehber/yapay-zeka-sohbet-verisi-egitim-kapatma-saklama-suresi/): Sohbetlerinizin model eğitiminde kullanılmasını kapatma adımları ve ayar kapalıyken ChatGPT, Gemini ve Claude'un veriyi ne kadar tuttuğu.
 
 ## Haber
-- [WhatsApp bire bir sohbetlere kuantum sonrası katman ekliyor](https://corvuscollective.co/haber/gunluk/whatsapp-bire-bir-sohbetlere-kuantum-sonrasi-katman/)
+- [Google, Debian’ın anacron paketinde root arka kapısı buldu](https://corvuscollective.co/haber/gunluk/google-debian-anacron-root-arka-kapisi/)
+- [Nexi’de veri ihlali: kart bilgileri ve bazı CVV kodları çalındı](https://corvuscollective.co/haber/gunluk/nexi-veri-ihlali-kart-bilgileri-bazi-cvv-kodlari/)
+- [WhatsApp bire bir sohbetlere kuantum sonrası şifreleme katmanı ekliyor](https://corvuscollective.co/haber/gunluk/whatsapp-bire-bir-sohbetlere-kuantum-sonrasi-katman/)
 - [X, uzun makale kapısını ücretsiz hesaplara açtı](https://corvuscollective.co/haber/gunluk/x-uzun-makale-ozelligi-ucretsiz-hesaplara-acildi/)
 - [Palo Alto Networks, yapay zekâ ajanlı Terra Security’yi alıyor](https://corvuscollective.co/haber/gunluk/palo-alto-networks-terra-security-satin-alma/)
 - [LG webOS 27’de ana ekranı içerik odaklı hale getiriyor](https://corvuscollective.co/haber/gunluk/lg-webos-27-ana-ekran-icerik-odakli/)
@@ -180,6 +187,11 @@
 - [Privacy policy](https://corvuscollective.co/en/privacy/)
 - [Terms of use](https://corvuscollective.co/en/terms/)
 - [All guides](https://corvuscollective.co/en/news/guides/)
+- [How to use ChatGPT: from your first chat to your first file](https://corvuscollective.co/en/news/guides/how-to-use-chatgpt/): How to use ChatGPT: start a chat, try it without an account, change the menu language, search the web, upload a file and share a conversation.
+- [Turkish text to speech: how to get a natural voiceover](https://corvuscollective.co/en/news/guides/turkish-text-to-speech-natural-voiceover/): How to turn a script into natural Turkish speech: choosing a voice, pauses, numbers and abbreviations, plus what free plans allow for commercial work.
+- [Sora has shut down: choosing between Veo, Kling and Runway](https://corvuscollective.co/en/news/guides/sora-alternatives-veo-kling-runway/): Sora is closed, so what now? How Veo, Kling and Runway differ on length, sound, credits and usage rights, with the credit cost of one minute.
+- [How to make a song with Suno: from lyrics to a finished track](https://corvuscollective.co/en/news/guides/how-to-make-a-song-with-suno/): Steps for making a song from your own lyrics in Suno, with prompts to copy, pronunciation fixes, ways to extend a track, and the free plan's limits.
+- [Free AI image generators: what each one really gives you](https://corvuscollective.co/en/news/guides/free-ai-image-generators/): Daily allowance, download size and usage rights for free AI image generators, compared from sources read on 26 December 2026.
 - [ChatGPT, Claude or Gemini: which one for which job?](https://corvuscollective.co/en/news/guides/chatgpt-claude-gemini-which-one/): Choosing between ChatGPT, Claude and Gemini: free limits, long documents, writing, code and Google accounts compared, plus a fair way to test two of them.
 - [How to write Excel formulas with ChatGPT, step by step](https://corvuscollective.co/en/news/guides/write-excel-formulas-with-chatgpt/): A copy-ready prompt for Excel formulas with ChatGPT, plus local function names, comma or semicolon separators, the #NAME? error and how to test results.
 - [How to write a CV with ChatGPT without inventing anything](https://corvuscollective.co/en/news/guides/write-a-cv-with-chatgpt/): How to build a CV with ChatGPT: fact sheet, job ad analysis, achievement lines, an ATS check and copy-ready prompts that catch invented details.
@@ -194,7 +206,9 @@
 - [Remove ChatGPT, Claude and Gemini access to Gmail and Drive](https://corvuscollective.co/en/news/guides/remove-chatgpt-claude-gemini-access-gmail-google-drive/): Steps to disconnect ChatGPT, Claude and Gemini from Gmail and Drive, check the permission in your Google Account, and clear what is left behind.
 - [Fake job interview? How to check a coding test repo safely](https://corvuscollective.co/en/news/guides/fake-job-interview-coding-test-check-repo-safely/): Files to read before running a recruiter's GitHub project, the VS Code and npm settings that matter, and what to do if you already ran it.
 - [Turn off AI training in ChatGPT, Gemini and Claude: what stays](https://corvuscollective.co/en/news/guides/turn-off-ai-training-chat-retention-chatgpt-gemini-claude/): How to stop your chats being used for model training, and how long ChatGPT, Gemini and Claude still keep them once the setting is off.
-- [WhatsApp adds a post-quantum layer to one-to-one chats](https://corvuscollective.co/en/news/daily/whatsapp-adds-post-quantum-layer-to-one-to-one-chats/)
+- [Google finds a root backdoor hidden in Debian’s anacron package](https://corvuscollective.co/en/news/daily/google-finds-root-backdoor-in-debian-anacron/)
+- [Nexi data breach: stolen card data includes some CVV codes](https://corvuscollective.co/en/news/daily/nexi-data-breach-card-details-some-cvv-codes/)
+- [WhatsApp adds a post-quantum encryption layer to one-to-one chats](https://corvuscollective.co/en/news/daily/whatsapp-adds-post-quantum-layer-to-one-to-one-chats/)
 - [X opens long-form Articles to free accounts](https://corvuscollective.co/en/news/daily/x-opens-long-form-articles-to-free-accounts/)
 - [Palo Alto Networks to buy Terra Security, the AI attacker simulator](https://corvuscollective.co/en/news/daily/palo-alto-networks-to-acquire-terra-security/)
 - [LG reshapes the webOS 27 home screen around what you watch](https://corvuscollective.co/en/news/daily/lg-webos-27-content-first-home-screen/)
