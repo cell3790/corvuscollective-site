@@ -1,0 +1,316 @@
+# Corvus Collective
+
+> Corvus Collective yapay zekâ, teknoloji, siber güvenlik ve dijital dünya haberleri yapan bir haber ajansıdır. Bu alanlardaki gelişmeleri her gün resmî kaynaklardan izler ve Türkçe ve İngilizce yayımlar. Dokuz bölüm: Modeller, Görsel ve Tasarım, Video ve 3B, Ses ve Müzik, Kod ve Ajanlar, Reklam ve Marka, Kurallar ve Telif, Şirketler ve Yatırım, Siber Güvenlik. Her haber iki ayrı kuruluşun kaynağına dayanır. Olgular yansızdır; yorum her haberin altında ayrı, işaretli bir "Corvus bakışı" kutusundadır. Haberler yapay zekâ desteğiyle hazırlanır ve her haberin altındaki not bunu söyler. Her cuma haftanın dört haberi Corvus Lens adlı haftalık sayıda toplanır; haftalık sayı Corvus editör masasının onayıyla çıkar. Haberleri prompt mühendisliğini kreatif yönetimle birleştiren ekip yapar; aynı ekip markalar için ajans işi de yapar.
+
+## Ajans (haberin arkasındaki ekip)
+- [Hizmetler](https://corvuscollective.co/ajans/): haberini yaptığımız araçlarla markalar için strateji, marka kimliği, içerik, dijital, performans, lansman, SEO, yapay zekâ görünürlüğü
+- [Strateji](https://corvuscollective.co/ajans/strateji/): Ne diyeceğinizi, kime ve hangi sırayla söyleyeceğinizi netleştiriyoruz.
+- [Marka kimliği](https://corvuscollective.co/ajans/marka-kimligi/): Logo, renk, yazı ve kurallar: her ekranda aynı karakter.
+- [İçerik](https://corvuscollective.co/ajans/icerik/): Yazı, görsel ve video; her hafta, aynı ritimde.
+- [Dijital](https://corvuscollective.co/ajans/dijital/): Hızlı açılan, akılda kalan, aranınca bulunan web siteleri.
+- [Performans](https://corvuscollective.co/ajans/performans/): Ölçülebilir reklam: hedef, bütçe ve durma kuralı baştan yazılı.
+- [Lansman](https://corvuscollective.co/ajans/lansman/): Yeni ürün, yeni marka, yeni pazar: tek takvim, tek ritim.
+- [SEO](https://corvuscollective.co/ajans/seo/): Teknik düzen, içerik ve iç bağlantı: aranınca bulunmak için.
+- [Yapay zekâ görünürlüğü](https://corvuscollective.co/ajans/yapay-zeka-gorunurlugu/): Yapay zekâ asistanları markanızı anıyor mu, hangi kaynakla?
+- [İletişim](https://corvuscollective.co/#iletisim): hello@corvuscollective.co
+
+## Rehberler
+- [Bütün rehberler](https://corvuscollective.co/haber/rehber/)
+- [ChatGPT, Claude, Gemini: hangi iş için hangisi?](https://corvuscollective.co/haber/rehber/chatgpt-claude-gemini-hangisi/): ChatGPT, Claude ve Gemini arasında seçim: ücretsiz sınırlar, uzun belge, Türkçe metin, kod ve Google hesabı için kıyas tablosu ve adil deneme yöntemi.
+- [ChatGPT ile Excel formülü yazdırma: adım adım](https://corvuscollective.co/haber/rehber/chatgpt-excel-formulu-yazdirma/): ChatGPT ile Excel formülü yazdırma: tabloyu tarif eden hazır komut, Türkçe işlev adları, noktalı virgül ayracı, #AD? hatası ve sonucu sınama yolları.
+- [ChatGPT ile CV hazırlama: ilana uygun, abartısız](https://corvuscollective.co/haber/rehber/chatgpt-ile-cv-hazirlama/): ChatGPT ile CV hazırlama adım adım: bilgi formu, ilan analizi, başarı cümleleri, ATS kontrolü ve uydurma bilgiyi yakalayan kopyalanabilir komutlar.
+- [Haftalık içerik planı: küçük işletme için hazır şablon](https://corvuscollective.co/haber/rehber/haftalik-icerik-plani-yapay-zeka/): Haftalık içerik planı için kopyalanabilir tablo, yapay zekâ komutları, örnek bir kahveci planı, özel gün seçimi ve tek günde üretim sırası.
+- [İyi prompt nasıl yazılır? Kopyalanacak 20 örnek](https://corvuscollective.co/haber/rehber/iyi-prompt-nasil-yazilir/): İyi prompt nasıl yazılır: görev, bağlam, biçim ve sınırdan oluşan basit kalıp, yaygın hatalar ve iş, okul, günlük hayat için 20 hazır örnek komut.
+- [Ücretsiz yapay zekâ araçları ve gerçek sınırları](https://corvuscollective.co/haber/rehber/ucretsiz-yapay-zeka-araclari/): Ücretsiz yapay zekâ araçları nerede duruyor? Dokuz aracın dosya, kredi, süre ve ticari kullanım sınırları; 25 Aralık 2026 tarihli, resmî sayfalardan.
+- [Uzun PDF nasıl özetlenir? Kaynağı kaçırmadan okuma](https://corvuscollective.co/haber/rehber/uzun-pdf-ozetleme/): Uzun PDF nasıl özetlenir: sayfa numaralı özet komutları, dosyayı bölme, iki belgeyi karşılaştırma ve ChatGPT, Gemini, Claude'un güncel dosya sınırları.
+- [Yapay zekâ etiketi: Instagram, TikTok, YouTube kuralları](https://corvuscollective.co/haber/rehber/yapay-zeka-etiketi-instagram-tiktok-youtube/): Yapay zekâ etiketi hangi içerikte zorunlu, nereden eklenir, erişimi düşürür mü? Instagram, TikTok ve YouTube kuralları, adımlar ve Türkiye'de reklam şartı.
+- [Yapay zekâ ile verilebilecek hizmetler: gerçekçi seçenekler](https://corvuscollective.co/haber/rehber/yapay-zeka-ile-verilebilecek-hizmetler/): Yapay zekâ ile verilebilecek hizmetler: mesleğe göre seçenekler, talep sınama, ilk paket şablonu, lisans ve vergi notları. Kazanç vaadi yok.
+- [Yapay zekâ ile ürün fotoğrafı: telefondan stüdyo görünümüne](https://corvuscollective.co/haber/rehber/yapay-zeka-urun-fotografi/): Yapay zekâ ile ürün fotoğrafı: telefonla doğru çekim, ürünü değiştirmeden arka plan yenileme komutları, parlak ürünler, seri işler ve pazaryeri kuralları.
+- [Android'de silinmeyen zararlı uygulama nasıl kaldırılır?](https://corvuscollective.co/haber/rehber/android-silinmeyen-zararli-uygulama-kaldirma/): Kaldır düğmesi çalışmıyor ya da ayarlar kendiliğinden kapanıyorsa güvenli mod, erişilebilirlik ve cihaz yöneticisi izniyle zararlı uygulamayı silme.
+- [ChatGPT, Claude ve Gemini'nin Gmail ve Drive erişimini kaldırma](https://corvuscollective.co/haber/rehber/chatgpt-claude-gemini-gmail-drive-erisimini-kaldirma/): ChatGPT, Claude ve Gemini'nin Gmail ve Drive bağlantısını kesme adımları, Google hesabındaki izin kontrolü ve bağlantı kesilince geride kalanlar.
+- [Sahte iş görüşmesi: kodlama testi güvenli mi, nasıl incelenir?](https://corvuscollective.co/haber/rehber/sahte-is-gorusmesi-kodlama-testi-guvenli-inceleme/): İşe alımcının gönderdiği GitHub projesini çalıştırmadan önce bakılacak dosyalar, VS Code ve npm ayarları, çalıştırdıysanız izlenecek adımlar.
+- [ChatGPT, Gemini ve Claude: eğitimi kapatma ve saklama süresi](https://corvuscollective.co/haber/rehber/yapay-zeka-sohbet-verisi-egitim-kapatma-saklama-suresi/): Sohbetlerinizin model eğitiminde kullanılmasını kapatma adımları ve ayar kapalıyken ChatGPT, Gemini ve Claude'un veriyi ne kadar tuttuğu.
+
+## Haber
+- [WhatsApp bire bir sohbetlere kuantum sonrası katman ekliyor](https://corvuscollective.co/haber/gunluk/whatsapp-bire-bir-sohbetlere-kuantum-sonrasi-katman/)
+- [X, uzun makale kapısını ücretsiz hesaplara açtı](https://corvuscollective.co/haber/gunluk/x-uzun-makale-ozelligi-ucretsiz-hesaplara-acildi/)
+- [Palo Alto Networks, yapay zekâ ajanlı Terra Security’yi alıyor](https://corvuscollective.co/haber/gunluk/palo-alto-networks-terra-security-satin-alma/)
+- [LG webOS 27’de ana ekranı içerik odaklı hale getiriyor](https://corvuscollective.co/haber/gunluk/lg-webos-27-ana-ekran-icerik-odakli/)
+- [Android Auto’nun YouTube listesinden dört marka düştü](https://corvuscollective.co/haber/gunluk/android-auto-youtube-listesinden-dort-marka-dustu/)
+- [Google, tıklamaları azaltan yapay zekâyı anlatan blog yazısını sildi](https://corvuscollective.co/haber/gunluk/google-cloud-blog-yazisi-kaldirildi-tiklamalar/)
+- [Claude web trafiğinde onuncudan dördüncü sıraya çıktı](https://corvuscollective.co/haber/gunluk/claude-web-trafiginde-onuncudan-dorduncu-siraya-cikti/)
+- [Take-Two, GTA 6’nın gayriresmî PC projelerini GitHub’da hedef aldı](https://corvuscollective.co/haber/gunluk/take-two-gta-6-resmi-olmayan-pc-projeleri-github/)
+- [OpenAI Voyager ile GPT-Ada’yı seçili kurumlara açıyor](https://corvuscollective.co/haber/gunluk/openai-voyager-gpt-ada-secili-kurumlara-aciliyor/)
+- [Google, Amerika’yı kimin kurduğu sorularındaki yapay zekâ yanıtlarını güncelliyor](https://corvuscollective.co/haber/gunluk/google-amerika-yi-kim-kurdu-yapay-zeka-yanitlari-guncelleme/)
+- [Meta’nın Muse ajanları artık birbiriyle konuşup işleri sahipleri adına yürütüyor](https://corvuscollective.co/haber/gunluk/meta-muse-network-ajanlar-birlikte-calisiyor/)
+- [Galaxy telefonlar için Hey ChatGPT komutunun izleri uygulama kodunda çıktı](https://corvuscollective.co/haber/gunluk/galaxy-hey-chatgpt-komutu-uygulama-kodunda-bulundu/)
+- [Gemini Helium geldi: Google’a göre Hydrogen’ın puanına çok daha az token’la ulaşıyor](https://corvuscollective.co/haber/gunluk/gemini-helium-hydrogen-puanini-daha-az-tokenla-yakaliyor/)
+- [Michael Dell’den Skydive ve Quick Write için fare kıyası](https://corvuscollective.co/haber/gunluk/michael-dell-skydive-quick-write-fare-kiyasi/)
+- [OpenAI’ın çip ajanları şiir yazdı, düğün planladı ve küçük bir dil modeli eğitti](https://corvuscollective.co/haber/gunluk/openai-ajanlari-siir-yazdi-dugun-planladi-kucuk-model-egitti/)
+- [Rust’a benzeyen Rattle ile Anthropic, program doğruluğunu matematikle göstermeyi deniyor](https://corvuscollective.co/haber/gunluk/anthropic-rattle-dili-matematiksel-dogrulama/)
+- [Booking.com’un kimlik doğrulama ortağı ihlal yaşadı, yüklenen belge görüntüleri etkilenmiş olabilir](https://corvuscollective.co/haber/gunluk/booking-com-kimlik-dogrulama-saglayicisi-ihlal/)
+- [Anthropic, Claude’un bulduğu biyoloji fikirlerini sınamak için 100 milyon dolara kadar hibe veriyor](https://corvuscollective.co/haber/gunluk/anthropic-claude-conjectures-biyoloji-hibe/)
+- [Gemini Helium sahnede: 1 milyon token’lık pencere ve ücretsiz erişim](https://corvuscollective.co/haber/gunluk/gemini-helium-duyuruldu/)
+- [ChatGPT sesli sohbette artık kamerayı da izliyor: GPT-Live-1.2 geldi](https://corvuscollective.co/haber/gunluk/chatgpt-sesli-sohbet-kamera-gpt-live-1-2/)
+- [Sahte işe alımcının kodlama testi, 1Password müşteri kayıtlarına uzanan yolu açtı](https://corvuscollective.co/haber/gunluk/sahte-ise-alimci-1password-musteri-kayitlari/)
+- [Muse’a anlattıkların ilgi özeti olarak Facebook ve Instagram’a taşınıyor](https://corvuscollective.co/haber/gunluk/muse-sohbet-ozeti-facebook-instagram-reklam/)
+- [Adalet Bakanlığı’nın acil uyarı sistemine NemesIIS açığıyla sızıldı](https://corvuscollective.co/haber/gunluk/adalet-bakanligi-acil-uyari-sistemi-nemesiis/)
+- [Chipotle, Nathan Fielder’ın 13 yıllık hediye kartı isteği için takipçilerden video istiyor](https://corvuscollective.co/haber/gunluk/chipotle-fielder-13-yillik-hediye-karti-istegi/)
+- [Meta’nın Muse Video 2’si sesli videoyu 30 saniyeye kadar üretiyor](https://corvuscollective.co/haber/gunluk/meta-muse-video-2-sesli-30-saniyelik-video/)
+- [Claude artık söylediğinizi yazıyor: Quick Write ve canlı çeviri beta’da](https://corvuscollective.co/haber/gunluk/claude-quick-write-dikte-canli-ceviri-beta/)
+- [Mistral 5 ailesi sahnede: Nano ve Flash önizlemeyle geldi](https://corvuscollective.co/haber/gunluk/mistral-5-nano-flash-onizleme/)
+- [ChatGPT Apple Watch’a geldi, ama saatte yalnız Dot ile konuşuyorsunuz](https://corvuscollective.co/haber/gunluk/chatgpt-apple-watch-uygulamasi-yalniz-dot-ile-calisiyor/)
+- [Cisco güvenlik duvarlarındaki 10.0 puanlık VPN açığı istismar ediliyor](https://corvuscollective.co/haber/gunluk/cisco-guvenlik-duvari-vpn-acigi-istismar-ediliyor/)
+- [Eski Mac’ler yama aldı: Tahoe ve Sequoia’da 200’den fazla açık kapandı](https://corvuscollective.co/haber/gunluk/eski-maclere-yama-dalgasi-tahoe-sequoia-200-acik/)
+- [Meta, ABD’de gençlere Instagram ve Facebook’ta mola uyarısı göstermeye başladı](https://corvuscollective.co/haber/gunluk/meta-genc-hesaplari-mola-hatirlatmasi-abd/)
+- [Tanı aracı kılığındaki 19 Firefox eklentisi kurumsal banka girişlerini hedef aldı](https://corvuscollective.co/haber/gunluk/tani-araci-kilifli-19-firefox-eklentisi-banka-parolalarini-hedefledi/)
+- [Safari’de görsel arama, Siri’ye üç İngilizce aksan: iOS 27.4 beta 1 geldi](https://corvuscollective.co/haber/gunluk/ios-27-4-beta-1-safari-gorsel-arama-siri-sesleri/)
+- [Apple, Apple Watch için hazırladığı Siri Recap ve Live Rewind’i beklemeye aldı](https://corvuscollective.co/haber/gunluk/apple-watch-siri-recap-live-rewind-ertelendi/)
+- [Migros’un Money Yemek kartı market rafından restoran masasına uzanıyor](https://corvuscollective.co/haber/gunluk/migros-money-yemek-karti-market-rafindan-restoran-masasina/)
+- [NemesIIS açığı: tek istekle IIS sunucusunda kod çalıştırma](https://corvuscollective.co/haber/gunluk/nemesiis-acigi-tek-istekle-iis-sunucusunda-kod-calistirma/)
+- [Siri AI Türkçe’ye kavuştu: iOS 27.3 iPhone’lara geldi](https://corvuscollective.co/haber/gunluk/siri-ai-turkceye-kavustu-ios-27-3/)
+- [Gemini Agent sizin yerinize işletmeleri arayıp randevu alıyor](https://corvuscollective.co/haber/gunluk/gemini-agent-isletmeleri-arayip-randevu-aliyor/)
+- [ChatGPT’nin Mac uygulaması artık sesle ekranda iş yapıyor: Skydive geldi](https://corvuscollective.co/haber/gunluk/openai-skydive-chatgpt-mac-sesle-bilgisayar-kontrolu/)
+- [Vite geliştirme sunucusundaki 9.1 puanlık açık CISA’nın sömürülen açıklar listesine girdi](https://corvuscollective.co/haber/gunluk/vite-gelistirme-sunucusu-acigi-cisa-kev-listesinde/)
+- [Gemini’nin yeni Agent sekmesi sabah özeti çıkarıyor, giriş ve alışverişi üstleniyor](https://corvuscollective.co/haber/gunluk/gemini-agent-sekmesi-sabah-ozeti-giris-ve-alisveris/)
+- [WhatsApp, fotoğraf ve videoyu sıkıştırmadan gönderme seçeneğini beta’da deniyor](https://corvuscollective.co/haber/gunluk/whatsapp-sikistirmasiz-fotograf-video-android-beta-testi/)
+- [Audi Londra’dan dört ödülle döndü, Nuvolari seri üretim dalında kazandı](https://corvuscollective.co/haber/gunluk/audi-nuvolari-londra-seri-uretim-dort-odul/)
+- [Gemini Live’da sesli sohbet sürerken klavye de açılıyor](https://corvuscollective.co/haber/gunluk/gemini-live-sesli-sohbet-surerken-klavye/)
+- [Aydın Adnan Menderes Üniversitesi’nde iki hesap üzerinden öğrenci kayıtlarına erişildi](https://corvuscollective.co/haber/gunluk/adu-veri-ihlali-iki-hesap-ogrenci-kayitlari/)
+- [Palo Alto güvenlik duvarlarında SAML açığı canlı saldırı altında](https://corvuscollective.co/haber/gunluk/palo-alto-pan-os-saml-acigi-istismar-ediliyor/)
+- [SharePoint açığı yamadan iki ay önce kullanıldı, NetScaler’a yükseltmeye dayanan önyükleme kiti kuruldu](https://corvuscollective.co/haber/gunluk/sharepoint-acigi-yamadan-iki-ay-once-netscaler-onyukleme-kiti/)
+- [Chaos fidye yazılımının karanlık ağdaki şantaj sitelerine el konuldu](https://corvuscollective.co/haber/gunluk/chaos-fidye-yazilimi-karanlik-ag-sitelerine-el-konuldu/)
+- [Sahada istismar edilen IIS açığına Microsoft’tan acil yama](https://corvuscollective.co/haber/gunluk/sahada-istismar-edilen-iis-acigina-acil-yama-cve-2026-105519/)
+- [GitHub’daki Mayıs saldırısı müşteri kayıtlarına uzandı: 4,300 depo kopyalandı](https://corvuscollective.co/haber/gunluk/github-mayis-saldirisi-musteri-bilgisi-4300-depo/)
+- [YouTube Android Auto’ya indi: video yalnızca park halinde açılıyor](https://corvuscollective.co/haber/gunluk/youtube-android-autoya-geldi-video-yalnizca-parkta/)
+- [YouTube’da yalnızca yapay zekânın ürettiği şarkıya abonelik payı çıkmayacak](https://corvuscollective.co/haber/gunluk/youtube-yapay-zeka-sarkilari-abonelik-payi/)
+- [HBO Max Türkiye’de reklamlı pakete başladı, ilk üç ay 159,90 TL](https://corvuscollective.co/haber/gunluk/hbo-max-turkiye-reklamli-paket-199-90-tl/)
+- [Vodafone’da 65 yaş üstü için Facebook artık kotadan düşmüyor](https://corvuscollective.co/haber/gunluk/vodafone-super65-facebook-kotadan-dusmuyor/)
+- [Meta’nın Muse ajanı artık Xero, HubSpot ve Adobe ile çalışıyor](https://corvuscollective.co/haber/gunluk/meta-muse-small-business-yeni-baglayicilar-xero-hubspot-adobe/)
+- [Reklamdan çıkmadan satın alma: Google, UCP ödemesini YouTube’a taşıdı](https://corvuscollective.co/haber/gunluk/youtube-reklamlarinda-ucp-odemesi/)
+- [Apache’nin HTTP/2 modülünde kritik açık kapandı, 13 sorun daha düzeltildi](https://corvuscollective.co/haber/gunluk/apache-2-4-72-http2-kritik-acik-yamasi/)
+- [HCP Terraform’a izinsiz erişim: HashiCorp bulut hizmetini askıya aldı](https://corvuscollective.co/haber/gunluk/hashicorp-hcp-terraform-askiya-alindi-yetkisiz-erisim/)
+- [Google AI Ultra aboneliğiniz Amp ve OpenCode gibi kodlama ajanlarında da geçiyor](https://corvuscollective.co/haber/gunluk/google-ai-ultra-gemini-4-ucuncu-taraf-kodlama-ajanlari-pilot/)
+- [NemesIIS: Tek HTTP isteğiyle kod çalıştırılabilen ASP.NET açığına yama geldi](https://corvuscollective.co/haber/gunluk/nemesiis-asp-net-acigi-tek-http-istegi-yama/)
+- [Microsoft Aralık yamasında 1,329 açığı kapattı, ikisi saldırı altındaydı](https://corvuscollective.co/haber/gunluk/microsoft-aralik-yamasi-1329-acik-ikisi-istismar-edildi/)
+- [Britanya siber eylem planını açıkladı: fidye ödemelerine yasak, taarruzi yeteneğe £2.5 milyar](https://corvuscollective.co/haber/gunluk/britanya-siber-eylem-plani-fidye-yasagi-taarruzi-yetenek/)
+- [CISA, aktif istismar edilen Exchange açığını listesine aldı; Microsoft geçici önlem sundu](https://corvuscollective.co/haber/gunluk/cisa-exchange-acigi-kev-microsoft-gecici-onlem/)
+- [TeamViewer, CVSS 10.0 puanlı zafiyet zincirini yamaladı](https://corvuscollective.co/haber/gunluk/teamviewer-cvss-10-zafiyet-zinciri-yamalandi/)
+- [Google DeepMind, Gemini’ye reklam getirecek bir direktör arıyor](https://corvuscollective.co/haber/gunluk/google-deepmind-gemini-reklam-direktoru-ilani/)
+- [Muse AB’ye geldi: Meta’nın yapay zekâ ajanı yetişkinlere açıldı](https://corvuscollective.co/haber/gunluk/meta-muse-ajani-abde-kullanima-acildi/)
+- [Exchange’in web postasında sıfır gün: açılan e-posta tarayıcıda kod çalıştırıyor, yama yok](https://corvuscollective.co/haber/gunluk/exchange-web-postasinda-sifir-gun-yama-yok/)
+- [Yunanistan vergi portalını yaklaşık üç saat kapattı, siber saldırı soruşturması sürüyor](https://corvuscollective.co/haber/gunluk/yunanistan-vergi-portali-uc-saat-kapandi-siber-saldiri/)
+- [YouTube Insights, reklamverenlere ücretli ve organik erişim örtüşmesini betada sunuyor](https://corvuscollective.co/haber/gunluk/youtube-insights-ucretli-organik-erisim-beta/)
+- [Gemini 4 Live ilk sesi 0,39 saniyede veriyor, Translate 70’ten fazla dilde](https://corvuscollective.co/haber/gunluk/gemini-4-live-ilk-ses-039-saniye/)
+- [DoorDash’a yapay zekâ araçlarıyla girildi, kullanıcı iletişim bilgileri açığa çıktı](https://corvuscollective.co/haber/gunluk/doordash-yapay-zeka-araclariyla-girilen-sistem-iletisim-bilgileri/)
+- [WhatsApp grupları Avrupa’da başka uygulamalara açılıyor, ilk kapıyı Balsio araladı](https://corvuscollective.co/haber/gunluk/whatsapp-gruplari-avrupada-ucuncu-taraf-uygulamalara-aciliyor/)
+- [Lunex Stealer, Avrupa’nın konaklama işletmelerine MSI’sız bir Windows betiğiyle uzanıyor](https://corvuscollective.co/haber/gunluk/lunex-stealer-avrupa-konaklama-isletmeleri-betik-zinciri/)
+- [TZRat, Android telefonların ekranını kullanıcıya sormadan saldırganlara canlı izletiyor](https://corvuscollective.co/haber/gunluk/tzrat-android-ekrani-izinsiz-canli-izletiyor/)
+- [Cleverbridge’in ödeme platformundan kart numaraları ve CVV kodları kopyalandı](https://corvuscollective.co/haber/gunluk/cleverbridge-odeme-karti-verileri-kopyalandi/)
+- [Münihli Agile Robots, SoftBank liderliğinde 500 milyon dolar topladı; değerleme 8,5 milyar dolar](https://corvuscollective.co/haber/gunluk/agile-robots-500-milyon-dolar-softbank/)
+- [Türk mühendislerin kurduğu each::labs, üretken medya altyapısı için 7 milyon dolar topladı](https://corvuscollective.co/haber/gunluk/eachlabs-7-milyon-dolar-tohum-yatirimi/)
+- [Alibaba’nın yapay zekâ bulutu yüzde 53 büyüdü, yatırım harcaması yüzde 60 arttı](https://corvuscollective.co/haber/gunluk/alibaba-yapay-zeka-bulutu-eylul-ceyregi/)
+- [İngiliz çip girişimi Fractile, ilk çipini göndermeden 5 milyar sterlini aşan değerlemeye ulaştı](https://corvuscollective.co/haber/gunluk/fractile-720-milyon-dolar-cip-yatirimi/)
+- [Nvidia’nın çeyrek geliri 115,8 milyar dolara çıktı, Vera Rubin rafları sevkiyata başladı](https://corvuscollective.co/haber/gunluk/nvidia-ucuncu-ceyrek-vera-rubin/)
+- [Avrupa Parlamentosu, kişinin kimliği ve sureti için Temel Haklar Şartı’nda yeni koruma istiyor](https://corvuscollective.co/haber/gunluk/avrupa-parlamentosu-suret-hakki-karari/)
+- [ABD, gelişmiş yapay zekâ çiplerine yurt dışı veri merkezlerinden uzaktan erişimi lisansa bağlıyor](https://corvuscollective.co/haber/gunluk/abd-cip-uzaktan-erisim-kurali/)
+- [New York Başsavcılığı, yapay zekâ yasalarını uygulamak için ASSET adlı özel bir birim kurdu](https://corvuscollective.co/haber/gunluk/new-york-basavcilik-yapay-zeka-birimi/)
+- [Avustralya, öncü yapay zekâ şirketlerine zorunlu güvenlik kuralları ve yeni bir denetçi getirmeyi planlıyor](https://corvuscollective.co/haber/gunluk/avustralya-oncu-yapay-zeka-guvenlik-yasasi/)
+- [Dört sivil toplum kuruluşu, beş yapay zekâ şirketi için mahkemeden geliştirme dondurması istiyor](https://corvuscollective.co/haber/gunluk/sivil-toplum-yapay-zeka-dondurma-davasi/)
+- [Microsoft Advertising teklif modellerini yeniden kurdu, şirkete göre “on yılın en büyük yükseltmesi”](https://corvuscollective.co/haber/gunluk/microsoft-reklam-teklif-modelleri/)
+- [Satışı yapay zekâ mı getirdi? IAB, krediyi kimin alacağına dair ortak bir çerçeve yayımladı](https://corvuscollective.co/haber/gunluk/iab-yapay-zeka-atif-plani/)
+- [AppsFlyer’ın ilk “iş yapan” ajanı Apple Ads tekliflerini değiştiriyor, ama onayı pazarlamacı veriyor](https://corvuscollective.co/haber/gunluk/appsflyer-apple-ads-ajani/)
+- [ChatGPT markanızı yanlış mı anlatıyor? Sitecore’un MarketingIQ’su düzeltme taslağını hazırlıyor](https://corvuscollective.co/haber/gunluk/sitecore-marketingiq/)
+- [Fish Audio’nun Live 3’ü konuşurken dinliyor: ne zaman susacağını insan sohbetlerinden öğrendi](https://corvuscollective.co/haber/gunluk/fish-audio-live-3/)
+- [ElevenLabs Scribe v3: 102 dilde daha az yanlış, canlı yayında artık kimin konuştuğu da belli](https://corvuscollective.co/haber/gunluk/elevenlabs-scribe-v3/)
+- [Suno, Ableton zaman çizelgesine giriyor: Bridge oturumu dinleyip ona uyan partiler yazıyor](https://corvuscollective.co/haber/gunluk/suno-bridge-ableton/)
+- [Spotify’ın yapay zekâ DJ’i dokuz yeni sese kavuştu, isteyen artık susturabiliyor](https://corvuscollective.co/haber/gunluk/spotify-dj-dokuz-yeni-ses/)
+- [DeepL’in yeni ses modeli Aure, çeviride yalnız sözü değil ses tonunu da taşıyor](https://corvuscollective.co/haber/gunluk/deepl-aure-ses-cevirisi/)
+- [Adobe, Premiere ve After Effects proje dosyalarını dış yapay zekâ ajanlarına açıyor](https://corvuscollective.co/haber/gunluk/adobe-premiere-after-effects-ajan-ve-mcp/)
+- [Meituan’ın açık avatar modeli on dakikayı aşan konuşan videoda yüzü sabit tutmayı vaat ediyor](https://corvuscollective.co/haber/gunluk/meituan-longcat-video-avatar-1-6/)
+- [Suno şarkıya klip de çekiyor: Visuals, şarkının yapısına ve sözlerine uyan 15 saniyelik videolar üretiyor](https://corvuscollective.co/haber/gunluk/suno-visuals-muzik-videosu/)
+- [Abu Dabi’den açık dünya modeli: PAN 2, yazılan eylemin sonucunu 20 saniyelik videoya döküyor](https://corvuscollective.co/haber/gunluk/mbzuai-pan-2-acik-dunya-modeli/)
+- [Runway, video tahmin eden dünya modelini robotlara açtı: Praxis-1 artık açık ağırlıklı](https://corvuscollective.co/haber/gunluk/runway-praxis-1-acik-agirlik/)
+- [AMD’nin Nitro-P’si görseli sıkıştırma katmanı olmadan, doğrudan piksellerde çiziyor](https://corvuscollective.co/haber/gunluk/amd-nitro-p-piksel-uzayi-gorsel-modeli/)
+- [MiniMax’in açık ağırlıklı H3-Image’ı 4K çiziyor, lisansı ABD ve AB’yi dışarıda bırakıyor](https://corvuscollective.co/haber/gunluk/minimax-h3-image-acik-agirlik/)
+- [Microsoft’un MAI Image 2.7’si düzenleme sıralamasında öne geçti, fiyatı da aşağı çekti](https://corvuscollective.co/haber/gunluk/microsoft-mai-image-2-7-ve-canvas/)
+- [Adobe, Firefly Design ile tasarım, animasyon ve 3B işini tek tuvalde topluyor](https://corvuscollective.co/haber/gunluk/adobe-firefly-design-ve-yaratici-ajan/)
+- [Chrome, Firefox ve Edge kodlama ajanlarına aynı web ders kitabını veriyor](https://corvuscollective.co/haber/gunluk/modern-web-guidance-tarayicilar/)
+- [Expo, kodlama ajanlarına buluttan iPhone ve Android simülatörü kiralıyor: dakikası 10 sent](https://corvuscollective.co/haber/gunluk/expo-simulators-ajanlar-icin/)
+- [Alibaba, Qoder’ın ajan motorunu Qwen Code’a taşıyıp açık kaynağa bıraktı](https://corvuscollective.co/haber/gunluk/qwen-code-1-0-qoder-birlesti/)
+- [Cursor Projects çok oyunculu oldu: ekip arkadaşlarının ajanları artık birbiriyle konuşuyor](https://corvuscollective.co/haber/gunluk/cursor-projects-cok-oyunculu/)
+- [Microsoft kendi kod modeli MAI Code 2’yi Copilot’a koydu: biraz geride, çok daha ucuz](https://corvuscollective.co/haber/gunluk/microsoft-mai-code-2/)
+- [Polonya’nın açık modeli Bielik 56 dile çıktı ve ajan yetenekleri kazandı](https://corvuscollective.co/haber/gunluk/bielik-3-1-polonya-56-dil/)
+- [Thinking Machines, 594 milyar parametreli Inkling 2 Small’u Apache 2.0 ile herkese bıraktı](https://corvuscollective.co/haber/gunluk/inkling-2-small-acik-agirlik/)
+- [Baidu’nun ERNIE 5.5 Flash önizlemesi Blender ve FreeCAD becerilerini öne çıkarıyor](https://corvuscollective.co/haber/gunluk/baidu-ernie-5-5-flash-onizleme/)
+- [Gemini 4 Neon: Google ailenin ortasına daha ucuz bir iş atı koydu](https://corvuscollective.co/haber/gunluk/gemini-4-neon-orta-boy/)
+- [Alibaba’nın Qwen4-Max’i 2,4 trilyon parametreyle geldi, ağırlıklar ise kasada](https://corvuscollective.co/haber/gunluk/qwen4-max-kapali-agirlik/)
+- [OpenAI, GPT-6.2 Astra ve GPT-6.2 Sol modellerini kullanıma açtı](https://corvuscollective.co/haber/gunluk/openai-gpt-6-2-astra-ve-sol/)
+- [Google DeepMind, dünya modeli Genie 4’ü AI Ultra abonelerine açtı](https://corvuscollective.co/haber/gunluk/google-deepmind-genie-4/)
+- [Google, Google Ads’te A/B testi kurmak için öneriler yayımladı](https://corvuscollective.co/haber/gunluk/google-ads-ab-testi-onerileri/)
+- [AB Komisyonu, temel haklar etki değerlendirmesi şablonunu görüşe açtı](https://corvuscollective.co/haber/gunluk/ab-temel-haklar-etki-degerlendirmesi-sablonu/)
+- [Sayı 01: İki yeni model, tarayıcıda bir dünya, AB’den bir şablon ve reklam testi](https://corvuscollective.co/haber/sayi-01/)
+- [Issue 01: Two new models, a world in the browser, an EU template and ad testing](https://corvuscollective.co/en/news/issue-01/)
+- [Haberler ve sayı arşivi](https://corvuscollective.co/haber/)
+- [Yayın ilkeleri](https://corvuscollective.co/haber/yontem/): iki kaynak kuralı, olgu ile yorumun ayrılması, kaynağa saygı, yapay zekâ etiketi, bağımsızlık, açık düzeltme kaydı
+- [AB Yapay Zekâ Tüzüğü takvimi](https://corvuscollective.co/haber/takvim/): Tüzük (AB) 2024/1689, doğrulanmış tarihler
+- [Düzeltmeler](https://corvuscollective.co/haber/duzeltmeler/): herkese açık düzeltme kaydı
+- [Künye](https://corvuscollective.co/kunye/)
+- [Gizlilik politikası](https://corvuscollective.co/gizlilik/)
+- [Kullanım koşulları](https://corvuscollective.co/kosullar/)
+- [RSS (TR)](https://corvuscollective.co/haber/rss.xml), [RSS (EN)](https://corvuscollective.co/en/news/rss.xml)
+- [İnteraktif evren](https://corvuscollective.co/evren/): ajansın tek sayfalık etkileşimli tanıtımı
+
+## English
+- [Home](https://corvuscollective.co/en/)
+- [AI, technology and cybersecurity news](https://corvuscollective.co/en/news/)
+- [Agency: the team behind the news](https://corvuscollective.co/en/agency/): strategy, brand identity, content, digital, performance, launches, SEO and AI visibility for brands, using the tools we report on
+- [Strategy](https://corvuscollective.co/en/agency/strategy/): We pin down what you will say, to whom and in what order.
+- [Brand identity](https://corvuscollective.co/en/agency/brand-identity/): Logo, colour, type and rules: the same character on every screen.
+- [Content](https://corvuscollective.co/en/agency/content/): Writing, images and video; every week, at the same rhythm.
+- [Digital](https://corvuscollective.co/en/agency/digital/): Websites that open fast, stay in the mind and get found in search.
+- [Performance](https://corvuscollective.co/en/agency/performance/): Measurable advertising: goal, budget and stopping rule in writing from the start.
+- [Launch](https://corvuscollective.co/en/agency/launch/): New product, new brand, new market: one calendar, one rhythm.
+- [SEO](https://corvuscollective.co/en/agency/seo/): Technical structure, content and internal links: so people find you when they search.
+- [AI visibility](https://corvuscollective.co/en/agency/ai-visibility/): Do AI assistants mention your brand, and on what source?
+- [Publishing principles](https://corvuscollective.co/en/news/principles/): two-source rule, facts kept apart from opinion, respect for sources, AI labels, independence, public corrections log
+- [EU AI Act timeline](https://corvuscollective.co/en/news/timeline/): Regulation (EU) 2024/1689, verified dates
+- [Corrections](https://corvuscollective.co/en/news/corrections/): public corrections log
+- [Imprint](https://corvuscollective.co/en/imprint/)
+- [Privacy policy](https://corvuscollective.co/en/privacy/)
+- [Terms of use](https://corvuscollective.co/en/terms/)
+- [All guides](https://corvuscollective.co/en/news/guides/)
+- [ChatGPT, Claude or Gemini: which one for which job?](https://corvuscollective.co/en/news/guides/chatgpt-claude-gemini-which-one/): Choosing between ChatGPT, Claude and Gemini: free limits, long documents, writing, code and Google accounts compared, plus a fair way to test two of them.
+- [How to write Excel formulas with ChatGPT, step by step](https://corvuscollective.co/en/news/guides/write-excel-formulas-with-chatgpt/): A copy-ready prompt for Excel formulas with ChatGPT, plus local function names, comma or semicolon separators, the #NAME? error and how to test results.
+- [How to write a CV with ChatGPT without inventing anything](https://corvuscollective.co/en/news/guides/write-a-cv-with-chatgpt/): How to build a CV with ChatGPT: fact sheet, job ad analysis, achievement lines, an ATS check and copy-ready prompts that catch invented details.
+- [Weekly content plan with AI: a small business template](https://corvuscollective.co/en/news/guides/weekly-content-plan-with-ai/): A weekly content plan you can copy: a blank table, AI prompts, a sample plan for a coffee shop, how to choose special days and a one-day workflow.
+- [How to write a good prompt, with 20 examples to copy](https://corvuscollective.co/en/news/guides/how-to-write-a-good-prompt/): How to write a good prompt: a simple pattern of task, context, format and limits, common mistakes, and 20 ready examples for work, study and home.
+- [Free AI tools and their real limits](https://corvuscollective.co/en/news/guides/free-ai-tools-real-limits/): Where do free AI tools stop? File, credit, time and commercial-use limits for nine tools, taken from official pages and dated 25 December 2026.
+- [How to summarize a long PDF without losing the source](https://corvuscollective.co/en/news/guides/summarize-long-pdf-with-ai/): How to summarize a long PDF with AI: prompts that cite pages, splitting big files, comparing two documents, and current ChatGPT, Gemini and Claude limits.
+- [AI label rules on Instagram, TikTok and YouTube](https://corvuscollective.co/en/news/guides/ai-label-rules-instagram-tiktok-youtube/): When an AI label is required on Instagram, TikTok and YouTube, where to switch it on, whether it affects reach, and what to do if one appears by mistake.
+- [Services you can offer with AI: realistic options](https://corvuscollective.co/en/news/guides/services-you-can-offer-with-ai/): Services you can offer with AI: options by background, ways to test demand, a first package template, licence and tax notes. No income claims or figures.
+- [AI product photography: from phone shot to studio look](https://corvuscollective.co/en/news/guides/ai-product-photography/): AI product photos from a phone shot: light and angles, prompts that change only the background, shiny items, large batches and marketplace rules.
+- [How to remove a malicious Android app that won't uninstall](https://corvuscollective.co/en/news/guides/remove-android-malware-app-that-wont-uninstall/): If Uninstall does nothing or Settings keeps closing, use safe mode, accessibility and device admin controls to remove a malicious Android app.
+- [Remove ChatGPT, Claude and Gemini access to Gmail and Drive](https://corvuscollective.co/en/news/guides/remove-chatgpt-claude-gemini-access-gmail-google-drive/): Steps to disconnect ChatGPT, Claude and Gemini from Gmail and Drive, check the permission in your Google Account, and clear what is left behind.
+- [Fake job interview? How to check a coding test repo safely](https://corvuscollective.co/en/news/guides/fake-job-interview-coding-test-check-repo-safely/): Files to read before running a recruiter's GitHub project, the VS Code and npm settings that matter, and what to do if you already ran it.
+- [Turn off AI training in ChatGPT, Gemini and Claude: what stays](https://corvuscollective.co/en/news/guides/turn-off-ai-training-chat-retention-chatgpt-gemini-claude/): How to stop your chats being used for model training, and how long ChatGPT, Gemini and Claude still keep them once the setting is off.
+- [WhatsApp adds a post-quantum layer to one-to-one chats](https://corvuscollective.co/en/news/daily/whatsapp-adds-post-quantum-layer-to-one-to-one-chats/)
+- [X opens long-form Articles to free accounts](https://corvuscollective.co/en/news/daily/x-opens-long-form-articles-to-free-accounts/)
+- [Palo Alto Networks to buy Terra Security, the AI attacker simulator](https://corvuscollective.co/en/news/daily/palo-alto-networks-to-acquire-terra-security/)
+- [LG reshapes the webOS 27 home screen around what you watch](https://corvuscollective.co/en/news/daily/lg-webos-27-content-first-home-screen/)
+- [Four brands drop off Android Auto’s YouTube support list](https://corvuscollective.co/en/news/daily/four-brands-drop-off-android-auto-youtube-list/)
+- [Google pulls Cloud blog post on AI search and fewer clicks](https://corvuscollective.co/en/news/daily/google-removes-cloud-blog-post-on-ai-search-clicks/)
+- [Claude jumps from tenth to fourth in AI tool web traffic](https://corvuscollective.co/en/news/daily/claude-jumps-from-tenth-to-fourth-in-ai-tool-web-traffic/)
+- [Take-Two goes after unofficial GTA 6 PC projects on GitHub](https://corvuscollective.co/en/news/daily/take-two-targets-unofficial-gta-6-pc-projects-github/)
+- [OpenAI’s Voyager program opens GPT-Ada to select firms](https://corvuscollective.co/en/news/daily/openai-voyager-gpt-ada-select-organizations/)
+- [Google rolls out a fix for AI answers on who built America](https://corvuscollective.co/en/news/daily/google-updates-ai-answers-on-who-built-america/)
+- [Meta gives Muse agents a way to chat with one another and split planning chores](https://corvuscollective.co/en/news/daily/meta-muse-network-agents-work-together/)
+- [Hey ChatGPT wake command for Galaxy phones spotted in ChatGPT app code](https://corvuscollective.co/en/news/daily/hey-chatgpt-galaxy-wake-command-found-in-app-code/)
+- [Gemini Helium arrives: Google says it hits Hydrogen’s score on far fewer tokens](https://corvuscollective.co/en/news/daily/gemini-helium-matches-hydrogen-score-with-fewer-tokens/)
+- [Michael Dell likens Skydive and Quick Write to the mouse](https://corvuscollective.co/en/news/daily/michael-dell-compares-skydive-quick-write-to-the-mouse/)
+- [OpenAI’s chip-tuning agents wrote poems, planned a wedding and trained a tiny model](https://corvuscollective.co/en/news/daily/openai-agents-wrote-poems-planned-wedding-trained-small-model/)
+- [Anthropic’s Rust-like Rattle language tries to prove programs correct with math](https://corvuscollective.co/en/news/daily/anthropic-rattle-language-math-verification/)
+- [Booking.com’s ID check partner was breached, and uploaded document images may be exposed](https://corvuscollective.co/en/news/daily/booking-com-id-verification-provider-breach/)
+- [Anthropic backs Claude’s biology hunches with up to $100 million for lab testing](https://corvuscollective.co/en/news/daily/anthropic-claude-conjectures-biology-grants/)
+- [Gemini Helium arrives with a 1M-token window and free access](https://corvuscollective.co/en/news/daily/gemini-helium-announced/)
+- [ChatGPT’s voice chat now watches through your camera with GPT-Live-1.2](https://corvuscollective.co/en/news/daily/chatgpt-voice-gpt-live-1-2-live-video/)
+- [A fake recruiter’s coding test opened the path to 1Password customer records](https://corvuscollective.co/en/news/daily/fake-recruiter-coding-test-1password-customer-records/)
+- [What you tell Muse now travels to Facebook and Instagram as an interest summary](https://corvuscollective.co/en/news/daily/muse-chat-summaries-facebook-instagram-ads/)
+- [NemesIIS flaw reportedly opens DOJ emergency alert system to hackers](https://corvuscollective.co/en/news/daily/doj-emergency-alert-system-nemesiis-breach/)
+- [Chipotle asks followers to finish Nathan Fielder’s 13-year-old gift card request](https://corvuscollective.co/en/news/daily/chipotle-fielder-13-year-old-gift-card-request/)
+- [Meta’s Muse Video 2 generates clips with sound, up to 30 seconds](https://corvuscollective.co/en/news/daily/meta-muse-video-2-sound-video-30-seconds/)
+- [Claude now types what you say, and translates speech live in beta](https://corvuscollective.co/en/news/daily/claude-quick-write-dictation-live-translation-beta/)
+- [Mistral 5 family opens with two previews: Nano and Flash](https://corvuscollective.co/en/news/daily/mistral-5-nano-flash-preview/)
+- [ChatGPT lands on Apple Watch, but only to talk with your Dot](https://corvuscollective.co/en/news/daily/chatgpt-apple-watch-app-works-only-with-dot/)
+- [Cisco firewall VPN bug rated 10.0 is being used in real attacks](https://corvuscollective.co/en/news/daily/cisco-firewall-vpn-flaw-rated-10-exploited/)
+- [Older Macs get a patch wave: 200-plus flaws closed in Tahoe and Sequoia](https://corvuscollective.co/en/news/daily/older-macs-patch-wave-tahoe-sequoia-200-flaws/)
+- [Meta starts nudging US teens to take breaks on Instagram and Facebook](https://corvuscollective.co/en/news/daily/meta-teen-accounts-break-reminders-us/)
+- [Nineteen Firefox add-ons dressed as diagnostic tools went after business bank logins](https://corvuscollective.co/en/news/daily/19-firefox-add-ons-posing-as-diagnostic-tools-went-after-business/)
+- [Safari visual search and three new Siri accents land in iOS 27.4 beta 1](https://corvuscollective.co/en/news/daily/ios-27-4-beta-1-safari-visual-search-siri-voices/)
+- [Apple puts Siri Recap and Live Rewind for Apple Watch on hold](https://corvuscollective.co/en/news/daily/apple-watch-siri-recap-live-rewind-on-hold/)
+- [Migros’s Money Yemek card works from store aisles to restaurant tables](https://corvuscollective.co/en/news/daily/migros-money-yemek-card-store-aisles-to-restaurant-tables/)
+- [NemesIIS flaw lets a single request run code on IIS servers](https://corvuscollective.co/en/news/daily/nemesiis-flaw-single-request-code-execution-iis/)
+- [Siri AI learns Turkish as iOS 27.3 lands on iPhone](https://corvuscollective.co/en/news/daily/siri-ai-learns-turkish-ios-27-3-iphone/)
+- [Google’s Gemini Agent phones businesses and books appointments for you](https://corvuscollective.co/en/news/daily/gemini-agent-phones-businesses-and-books-appointments/)
+- [ChatGPT’s Mac app learns to work your screen by voice with Skydive](https://corvuscollective.co/en/news/daily/openai-skydive-chatgpt-mac-voice-computer-control/)
+- [A 9.1-rated Vite dev server bug lands on CISA’s exploited-flaws list](https://corvuscollective.co/en/news/daily/vite-dev-server-flaw-added-to-cisa-kev-catalog/)
+- [Gemini’s new Agent tab compiles your morning rundown and handles sign-ins and shopping](https://corvuscollective.co/en/news/daily/gemini-agent-tab-morning-rundown-sign-ins-and-purchases/)
+- [WhatsApp tries sending photos and video without compression in beta](https://corvuscollective.co/en/news/daily/whatsapp-uncompressed-photo-video-android-beta-test/)
+- [Four prizes for Audi in London, Nuvolari named production car of the year](https://corvuscollective.co/en/news/daily/audi-nuvolari-production-car-of-the-year-four-prizes-london/)
+- [Gemini Live now lets you type without hanging up the call](https://corvuscollective.co/en/news/daily/gemini-live-typing-while-talking/)
+- [Two accounts opened student records at Aydın Adnan Menderes University](https://corvuscollective.co/en/news/daily/adu-data-breach-two-accounts-student-records/)
+- [Palo Alto Firewalls Face Live Attacks Through a SAML Bug](https://corvuscollective.co/en/news/daily/palo-alto-pan-os-saml-flaw-exploited/)
+- [SharePoint flaw abused two months before its fix, while NetScaler gets a bootkit that outlasts upgrades](https://corvuscollective.co/en/news/daily/sharepoint-flaw-abused-before-patch-netscaler-bootkit/)
+- [Chaos ransomware’s dark web extortion sites seized in international operation](https://corvuscollective.co/en/news/daily/chaos-ransomware-dark-web-extortion-sites-seized/)
+- [Microsoft rushes a fix for an IIS flaw attackers are already using](https://corvuscollective.co/en/news/daily/microsoft-emergency-patch-exploited-iis-flaw-cve-2026-105519/)
+- [GitHub’s May breach reached customer records, with 4,300 repos copied](https://corvuscollective.co/en/news/daily/github-may-attack-customer-records-4300-repositories/)
+- [YouTube lands on Android Auto, but videos play only while parked](https://corvuscollective.co/en/news/daily/youtube-reaches-android-auto-video-only-when-parked/)
+- [YouTube cuts fully AI-made songs out of subscription payouts](https://corvuscollective.co/en/news/daily/youtube-fully-ai-songs-subscription-payouts/)
+- [HBO Max opens a cheaper ad-supported plan in Türkiye](https://corvuscollective.co/en/news/daily/hbo-max-turkiye-ad-supported-plan-199-90-tl/)
+- [Vodafone stops counting Facebook against data for over-65s](https://corvuscollective.co/en/news/daily/vodafone-super65-facebook-free-of-data-quota/)
+- [Meta’s Muse agent can now work with Xero, HubSpot and Adobe](https://corvuscollective.co/en/news/daily/meta-muse-small-business-new-connectors-xero-hubspot-adobe/)
+- [Buy without leaving the ad: Google puts UCP checkout inside YouTube](https://corvuscollective.co/en/news/daily/youtube-ads-ucp-checkout-google/)
+- [Apache 2.4.72 patches a critical HTTP/2 bug and 13 other flaws](https://corvuscollective.co/en/news/daily/apache-2-4-72-patches-critical-http2-flaw/)
+- [HashiCorp pulls HCP Terraform offline after unauthorized access](https://corvuscollective.co/en/news/daily/hashicorp-suspends-hcp-terraform-unauthorized-access/)
+- [Google AI Ultra now reaches Amp, OpenCode and other coding agents in a 30-day pilot](https://corvuscollective.co/en/news/daily/google-ai-ultra-gemini-4-third-party-coding-agents-pilot/)
+- [NemesIIS: Microsoft patches ASP.NET flaw reachable with one HTTP request](https://corvuscollective.co/en/news/daily/nemesiis-aspnet-flaw-single-http-request-patched/)
+- [Microsoft’s December patch batch tops 1,329 flaws, two already hit by attacks](https://corvuscollective.co/en/news/daily/microsoft-december-patch-tuesday-1329-flaws-two-exploited/)
+- [UK sets out cyber action plan: ransomware payment ban and £2.5 billion for offensive operations](https://corvuscollective.co/en/news/daily/uk-national-cyber-action-plan-ransomware-payment-ban-offensive-cyber/)
+- [CISA lists an actively exploited Exchange flaw as Microsoft offers a stopgap](https://corvuscollective.co/en/news/daily/cisa-exchange-flaw-kev-microsoft-stopgap/)
+- [TeamViewer patches CVSS 10.0 flaw chain tied to remote code execution](https://corvuscollective.co/en/news/daily/teamviewer-patches-cvss-10-flaw-chain/)
+- [Google DeepMind wants a director to bring ads to Gemini](https://corvuscollective.co/en/news/daily/google-deepmind-seeks-director-for-gemini-ads/)
+- [Meta opens its Muse AI agent to adults across the EU](https://corvuscollective.co/en/news/daily/meta-opens-muse-ai-agent-to-eu-adults/)
+- [Exchange webmail zero-day turns an opened email into running code; no patch yet](https://corvuscollective.co/en/news/daily/exchange-webmail-zero-day-no-patch-yet/)
+- [Greek tax portal dark for nearly three hours as cyberattack probe goes on](https://corvuscollective.co/en/news/daily/greek-tax-portal-offline-three-hours-cyberattack-probe/)
+- [YouTube Insights gives advertisers a beta look at paid and organic reach overlap](https://corvuscollective.co/en/news/daily/youtube-insights-paid-organic-reach-beta/)
+- [Gemini 4 Live speaks in 0.39 seconds as Translate covers 70+ languages](https://corvuscollective.co/en/news/daily/gemini-4-live-first-audio-039-seconds/)
+- [AI tools used to breach DoorDash, user contact details exposed](https://corvuscollective.co/en/news/daily/doordash-breached-with-ai-tools-user-contact-details-exposed/)
+- [WhatsApp group chats reach outside apps in Europe, with Balsio first through the door](https://corvuscollective.co/en/news/daily/whatsapp-group-chats-open-to-third-party-apps-in-europe/)
+- [Lunex Stealer reaches Europe’s hospitality firms through a Windows script that skips MSI](https://corvuscollective.co/en/news/daily/lunex-stealer-european-hospitality-script-chain/)
+- [TZRat malware lets attackers watch Android screens live without asking the user](https://corvuscollective.co/en/news/daily/tzrat-android-malware-streams-screens-without-consent/)
+- [Card numbers and CVV codes copied from Cleverbridge’s checkout platform](https://corvuscollective.co/en/news/daily/cleverbridge-payment-card-data-copied/)
+- [Munich’s Agile Robots raises $500 million led by SoftBank at an $8.5 billion valuation](https://corvuscollective.co/en/news/daily/agile-robots-500m-softbank/)
+- [Turkish-founded each::labs raises $7 million to build generative media infrastructure](https://corvuscollective.co/en/news/daily/eachlabs-7m-seed-generative-media/)
+- [Alibaba’s AI cloud grows 53% as capital spending jumps 60%](https://corvuscollective.co/en/news/daily/alibaba-ai-cloud-september-quarter/)
+- [UK chip startup Fractile tops a £5 billion valuation before shipping its first chip](https://corvuscollective.co/en/news/daily/fractile-720m-ai-chip-round/)
+- [Nvidia’s quarterly revenue hits $115.8 billion as Vera Rubin racks start shipping](https://corvuscollective.co/en/news/daily/nvidia-q3-fiscal-2027-vera-rubin/)
+- [European Parliament calls for identity and likeness rights in the EU Charter](https://corvuscollective.co/en/news/daily/european-parliament-likeness-rights-resolution/)
+- [US moves to put remote access to advanced AI chips through overseas data centres under licence](https://corvuscollective.co/en/news/daily/us-remote-access-ai-chip-rule/)
+- [New York’s attorney general sets up a dedicated unit, ASSET, to enforce AI laws](https://corvuscollective.co/en/news/daily/new-york-ag-asset-ai-unit/)
+- [Australia plans mandatory safety rules and a new regulator for frontier AI firms](https://corvuscollective.co/en/news/daily/australia-frontier-ai-safety-law/)
+- [Four nonprofits ask a court to freeze advanced AI work at five companies](https://corvuscollective.co/en/news/daily/nonprofits-sue-to-freeze-frontier-ai/)
+- [Microsoft Advertising rebuilds its bidding models and calls it the biggest upgrade in a decade](https://corvuscollective.co/en/news/daily/microsoft-advertising-bidding-models/)
+- [Did AI make the sale? IAB publishes a shared framework for who gets the credit](https://corvuscollective.co/en/news/daily/iab-ai-era-attribution-blueprint/)
+- [AppsFlyer’s first agent that acts changes Apple Ads bids, but the marketer signs off](https://corvuscollective.co/en/news/daily/appsflyer-apple-ads-agent/)
+- [Is ChatGPT getting your brand wrong? Sitecore’s MarketingIQ drafts the fix](https://corvuscollective.co/en/news/daily/sitecore-marketingiq/)
+- [Fish Audio’s Live 3 listens while it talks, having learned when to stop from human chats](https://corvuscollective.co/en/news/daily/fish-audio-live-3/)
+- [ElevenLabs Scribe v3 makes fewer mistakes in 102 languages and now tells live speakers apart](https://corvuscollective.co/en/news/daily/elevenlabs-scribe-v3/)
+- [Suno moves onto the Ableton timeline as Bridge writes parts that fit your session](https://corvuscollective.co/en/news/daily/suno-bridge-ableton/)
+- [Spotify’s AI DJ gets nine new voices, and listeners can now tell it to stop talking](https://corvuscollective.co/en/news/daily/spotify-dj-nine-new-voices/)
+- [DeepL’s new Aure voice model carries tone, not just words, across languages](https://corvuscollective.co/en/news/daily/deepl-aure-voice-translation/)
+- [Adobe opens Premiere and After Effects project files to outside AI agents](https://corvuscollective.co/en/news/daily/adobe-premiere-after-effects-agents-mcp/)
+- [Meituan's open avatar model aims to keep a face steady through talking videos past ten minutes](https://corvuscollective.co/en/news/daily/meituan-longcat-video-avatar-1-6/)
+- [Suno now shoots the video too: Visuals makes 15-second clips that follow a song's structure and lyrics](https://corvuscollective.co/en/news/daily/suno-visuals-music-video/)
+- [An open world model from Abu Dhabi: PAN 2 turns a written action into 20 seconds of video](https://corvuscollective.co/en/news/daily/mbzuai-pan-2-open-world-model/)
+- [Runway opens its video-predicting world model to robots: Praxis-1 now has open weights](https://corvuscollective.co/en/news/daily/runway-praxis-1-open-weights/)
+- [AMD's Nitro-P skips the compression layer and paints images directly in pixels](https://corvuscollective.co/en/news/daily/amd-nitro-p-pixel-space-image-model/)
+- [MiniMax's open-weight H3-Image draws in 4K, but its licence shuts out the US and EU](https://corvuscollective.co/en/news/daily/minimax-h3-image-open-weights/)
+- [Microsoft's MAI Image 2.7 tops an editing leaderboard and undercuts on price](https://corvuscollective.co/en/news/daily/microsoft-mai-image-2-7-canvas/)
+- [Adobe's Firefly Design puts design, animation and 3D on one canvas](https://corvuscollective.co/en/news/daily/adobe-firefly-design-creative-agent/)
+- [Chrome, Firefox and Edge hand coding agents the same web textbook](https://corvuscollective.co/en/news/daily/modern-web-guidance-browsers/)
+- [Expo rents coding agents cloud iPhone and Android simulators at 10 cents a minute](https://corvuscollective.co/en/news/daily/expo-simulators-for-agents/)
+- [Alibaba moves Qoder’s agent engine into Qwen Code and open-sources it](https://corvuscollective.co/en/news/daily/qwen-code-1-0-qoder-merge/)
+- [Cursor Projects goes multiplayer, and teammates’ agents now talk to each other](https://corvuscollective.co/en/news/daily/cursor-projects-multiplayer/)
+- [Microsoft puts its own MAI Code 2 into Copilot: slightly behind rivals, far cheaper](https://corvuscollective.co/en/news/daily/microsoft-mai-code-2/)
+- [Poland’s open model Bielik now covers 56 languages and gains agent skills](https://corvuscollective.co/en/news/daily/bielik-3-1-poland-56-languages/)
+- [Thinking Machines releases its 594-billion-parameter Inkling 2 Small under Apache 2.0](https://corvuscollective.co/en/news/daily/inkling-2-small-open-weights/)
+- [Baidu’s ERNIE 5.5 Flash preview puts Blender and FreeCAD skills up front](https://corvuscollective.co/en/news/daily/baidu-ernie-5-5-flash-preview/)
+- [Gemini 4 Neon: Google slots a cheaper workhorse into the middle of its lineup](https://corvuscollective.co/en/news/daily/gemini-4-neon-mid-tier/)
+- [Alibaba’s Qwen4-Max arrives with 2.4 trillion parameters, but the weights stay locked](https://corvuscollective.co/en/news/daily/qwen4-max-closed-weights/)
+- [OpenAI releases GPT-6.2 Astra and GPT-6.2 Sol](https://corvuscollective.co/en/news/daily/openai-gpt-6-2-astra-and-sol/)
+- [Google DeepMind opens its Genie 4 world model to AI Ultra subscribers](https://corvuscollective.co/en/news/daily/google-deepmind-genie-4/)
+- [Google publishes advice on running A/B tests in Google Ads](https://corvuscollective.co/en/news/daily/google-ads-ab-testing-advice/)
+- [European Commission seeks feedback on its fundamental rights assessment template](https://corvuscollective.co/en/news/daily/eu-fundamental-rights-impact-assessment-template/)
+
+## İletişim
+- hello@corvuscollective.co

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>404 — Kara deliğe düştün · Corvus Collective</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2301020A'/%3E%3Cg stroke='%23C9B27A' stroke-width='2.2' stroke-linecap='round'%3E%3Cline x1='14' y1='40' x2='26' y2='34'/%3E%3Cline x1='26' y1='34' x2='38' y2='38'/%3E%3Cline x1='38' y1='38' x2='50' y2='24'/%3E%3Cline x1='26' y1='34' x2='30' y2='20'/%3E%3C/g%3E%3Cg fill='%23F4E9C8'%3E%3Ccircle cx='14' cy='40' r='3.4'/%3E%3Ccircle cx='26' cy='34' r='4.4'/%3E%3Ccircle cx='38' cy='38' r='3.4'/%3E%3Ccircle cx='50' cy='24' r='4.8'/%3E%3Ccircle cx='30' cy='20' r='3'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{height:100%;background:#01020A;font-family:system-ui,-apple-system,sans-serif;color:#C7D0E8;overflow:hidden}
+  .wrap{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;position:relative;z-index:1}
+  .hole{width:120px;height:120px;border-radius:50%;background:#000;box-shadow:0 0 40px 12px rgba(255,170,80,.25), inset 0 0 20px #000;position:relative;margin-bottom:36px}
+  .hole::before{content:'';position:absolute;inset:-14px;border-radius:50%;border:2px solid rgba(255,205,120,.5);transform:scaleY(.35);filter:blur(1px)}
+  h1{font-size:clamp(26px,5vw,40px);color:#F4F6FC;font-weight:600;letter-spacing:-.01em;margin-bottom:12px}
+  p{font-size:15px;color:#9AAAC8;line-height:1.7;max-width:420px;margin-bottom:30px}
+  a{display:inline-block;color:#E8EDF8;text-decoration:none;font-size:13px;letter-spacing:.14em;text-transform:uppercase;border:1px solid rgba(199,208,232,.4);border-radius:30px;padding:13px 28px;transition:all .3s}
+  a:hover{border-color:#E8C77B;color:#F4E9C8;transform:translateY(-2px)}
+  .stars{position:fixed;inset:0;z-index:0}
+  .stars i{position:absolute;width:2px;height:2px;border-radius:50%;background:#F4E9C8;opacity:.5;animation:tw 3s infinite}
+  @keyframes tw{50%{opacity:.1}}
+</style>
+</head>
+<body>
+<div class="stars" id="st"></div>
+<div class="wrap">
+  <div class="hole"></div>
+  <h1>Kara deliğe düştün.</h1>
+  <p>Aradığın sayfa çekim merkezine kapılıp kayboldu — tıpkı takımyıldızı olmayan markalar gibi. Neyse ki senin bir çıkış yolun var.</p>
+  <a href="/">↺ Evrene geri dön</a>
+</div>
+<script>
+const st=document.getElementById('st');
+for(let i=0;i<60;i++){const s=document.createElement('i');
+  s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';
+  s.style.animationDelay=(Math.random()*3)+'s';st.appendChild(s);}
+</script>
+</body>
+</html>

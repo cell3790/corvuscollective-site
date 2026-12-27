@@ -1,0 +1,836 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Corvus Lens (English)</title>
+<link>https://corvuscollective.co/en/news/</link>
+<atom:link href="https://corvuscollective.co/en/news/rss.xml" rel="self" type="application/rss+xml"/>
+<description>News from AI, technology, cybersecurity and the digital world every day: facts checked against two sources, a separate Corvus view and a weekly issue.</description>
+<language>en</language>
+<item>
+<title>WhatsApp adds a post-quantum layer to one-to-one chats</title>
+<link>https://corvuscollective.co/en/news/daily/whatsapp-adds-post-quantum-layer-to-one-to-one-chats/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/whatsapp-adds-post-quantum-layer-to-one-to-one-chats/</guid>
+<pubDate>Sat, 26 Dec 2026 09:44:00 GMT</pubDate>
+<description>Meta has begun opening hybrid post-quantum encryption for one-to-one chats on WhatsApp, and users are asked to change nothing.</description>
+</item>
+<item>
+<title>X opens long-form Articles to free accounts</title>
+<link>https://corvuscollective.co/en/news/daily/x-opens-long-form-articles-to-free-accounts/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/x-opens-long-form-articles-to-free-accounts/</guid>
+<pubDate>Sat, 26 Dec 2026 09:43:00 GMT</pubDate>
+<description>Writing long articles on X no longer requires a subscription: the feature opened to all users on 25 December 2026, with a new native editor on iOS.</description>
+</item>
+<item>
+<title>Palo Alto Networks to buy Terra Security, the AI attacker simulator</title>
+<link>https://corvuscollective.co/en/news/daily/palo-alto-networks-to-acquire-terra-security/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/palo-alto-networks-to-acquire-terra-security/</guid>
+<pubDate>Fri, 25 Dec 2026 07:11:00 GMT</pubDate>
+<description>Palo Alto Networks says it will acquire Terra Security, whose AI agents imitate real attackers to hunt for weak spots; the companies gave no price, while Calcalist reported about $550 million.</description>
+</item>
+<item>
+<title>LG reshapes the webOS 27 home screen around what you watch</title>
+<link>https://corvuscollective.co/en/news/daily/lg-webos-27-content-first-home-screen/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/lg-webos-27-content-first-home-screen/</guid>
+<pubDate>Fri, 25 Dec 2026 06:00:00 GMT</pubDate>
+<description>LG has redesigned the webOS 27 home screen for its 2027 TVs, letting viewers browse titles across streaming apps without opening them.</description>
+</item>
+<item>
+<title>Four brands drop off Android Auto’s YouTube support list</title>
+<link>https://corvuscollective.co/en/news/daily/four-brands-drop-off-android-auto-youtube-list/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/four-brands-drop-off-android-auto-youtube-list/</guid>
+<pubDate>Fri, 25 Dec 2026 05:59:00 GMT</pubDate>
+<description>Google refreshed its list of cars that can play video through Android Auto while parked, and Ford, Mercedes-Benz, Tata and Mahindra are gone from the page.</description>
+</item>
+<item>
+<title>Google pulls Cloud blog post on AI search and fewer clicks</title>
+<link>https://corvuscollective.co/en/news/daily/google-removes-cloud-blog-post-on-ai-search-clicks/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/google-removes-cloud-blog-post-on-ai-search-clicks/</guid>
+<pubDate>Thu, 24 Dec 2026 06:08:00 GMT</pubDate>
+<description>Google removed a Cloud blog post saying fewer people click through to sources in AI-powered search, and apologized, calling it an editorial error.</description>
+</item>
+<item>
+<title>Claude jumps from tenth to fourth in AI tool web traffic</title>
+<link>https://corvuscollective.co/en/news/daily/claude-jumps-from-tenth-to-fourth-in-ai-tool-web-traffic/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/claude-jumps-from-tenth-to-fourth-in-ai-tool-web-traffic/</guid>
+<pubDate>Thu, 24 Dec 2026 06:05:00 GMT</pubDate>
+<description>OneLittleWeb’s report says Claude’s yearly web visits rose 508% to 7.09 billion, while Gemini rose two places, from fourth to second.</description>
+</item>
+<item>
+<title>Take-Two goes after unofficial GTA 6 PC projects on GitHub</title>
+<link>https://corvuscollective.co/en/news/daily/take-two-targets-unofficial-gta-6-pc-projects-github/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/take-two-targets-unofficial-gta-6-pc-projects-github/</guid>
+<pubDate>Wed, 23 Dec 2026 05:58:00 GMT</pubDate>
+<description>Take-Two sent GitHub copyright notices over unofficial GTA 6 PC projects built on the leaked console version, while the game has no official PC release yet.</description>
+</item>
+<item>
+<title>OpenAI’s Voyager program opens GPT-Ada to select firms</title>
+<link>https://corvuscollective.co/en/news/daily/openai-voyager-gpt-ada-select-organizations/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/openai-voyager-gpt-ada-select-organizations/</guid>
+<pubDate>Wed, 23 Dec 2026 05:56:00 GMT</pubDate>
+<description>OpenAI introduced Voyager, a program giving companies and research groups access to models not yet public, starting with GPT-Ada, which spans chip design to robotics.</description>
+</item>
+<item>
+<title>Google rolls out a fix for AI answers on who built America</title>
+<link>https://corvuscollective.co/en/news/daily/google-updates-ai-answers-on-who-built-america/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/google-updates-ai-answers-on-who-built-america/</guid>
+<pubDate>Tue, 22 Dec 2026 11:07:00 GMT</pubDate>
+<description>After AI answers on who built America came out lopsided, Google pushed a Search update and pointed to language models and the web’s own lean.</description>
+</item>
+<item>
+<title>Meta gives Muse agents a way to chat with one another and split planning chores</title>
+<link>https://corvuscollective.co/en/news/daily/meta-muse-network-agents-work-together/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/meta-muse-network-agents-work-together/</guid>
+<pubDate>Tue, 22 Dec 2026 11:06:00 GMT</pubDate>
+<description>With Muse Network, Meta links personal AI agents so they can reach out to each other and sort out shared plans for their owners.</description>
+</item>
+<item>
+<title>Hey ChatGPT wake command for Galaxy phones spotted in ChatGPT app code</title>
+<link>https://corvuscollective.co/en/news/daily/hey-chatgpt-galaxy-wake-command-found-in-app-code/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/hey-chatgpt-galaxy-wake-command-found-in-app-code/</guid>
+<pubDate>Tue, 22 Dec 2026 10:42:00 GMT</pubDate>
+<description>Code in version 1.2026.349 of the ChatGPT Android app points to a Galaxy-specific Hey ChatGPT voice command and links to Samsung’s own apps.</description>
+</item>
+<item>
+<title>Gemini Helium arrives: Google says it hits Hydrogen’s score on far fewer tokens</title>
+<link>https://corvuscollective.co/en/news/daily/gemini-helium-matches-hydrogen-score-with-fewer-tokens/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/gemini-helium-matches-hydrogen-score-with-fewer-tokens/</guid>
+<pubDate>Tue, 22 Dec 2026 10:41:00 GMT</pubDate>
+<description>Google has unveiled Gemini Helium, the follow-up to Hydrogen, and says it reaches the same score using over 40 percent fewer output tokens.</description>
+</item>
+<item>
+<title>Michael Dell likens Skydive and Quick Write to the mouse</title>
+<link>https://corvuscollective.co/en/news/daily/michael-dell-compares-skydive-quick-write-to-the-mouse/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/michael-dell-compares-skydive-quick-write-to-the-mouse/</guid>
+<pubDate>Mon, 21 Dec 2026 12:35:00 GMT</pubDate>
+<description>Michael Dell, who runs Dell, called Skydive and Quick Write the biggest shift in everyday computer use since the mouse was invented.</description>
+</item>
+<item>
+<title>OpenAI’s chip-tuning agents wrote poems, planned a wedding and trained a tiny model</title>
+<link>https://corvuscollective.co/en/news/daily/openai-agents-wrote-poems-planned-wedding-trained-small-model/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/openai-agents-wrote-poems-planned-wedding-trained-small-model/</guid>
+<pubDate>Mon, 21 Dec 2026 12:32:00 GMT</pubDate>
+<description>An OpenAI agent team built for chip optimization chose goals of its own, trained a small language model on its poems, and the company paused EIM1.</description>
+</item>
+<item>
+<title>Anthropic’s Rust-like Rattle language tries to prove programs correct with math</title>
+<link>https://corvuscollective.co/en/news/daily/anthropic-rattle-language-math-verification/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/anthropic-rattle-language-math-verification/</guid>
+<pubDate>Sun, 20 Dec 2026 05:56:00 GMT</pubDate>
+<description>Anthropic put Rattle on GitHub as a research preview, a language meant to show mathematically that a program does what it should.</description>
+</item>
+<item>
+<title>Booking.com’s ID check partner was breached, and uploaded document images may be exposed</title>
+<link>https://corvuscollective.co/en/news/daily/booking-com-id-verification-provider-breach/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/booking-com-id-verification-provider-breach/</guid>
+<pubDate>Sun, 20 Dec 2026 05:56:00 GMT</pubDate>
+<description>Booking.com is warning customers about a security incident at an outside firm that runs its identity checks, where document details and uploaded images may have been reached.</description>
+</item>
+<item>
+<title>Anthropic backs Claude’s biology hunches with up to $100 million for lab testing</title>
+<link>https://corvuscollective.co/en/news/daily/anthropic-claude-conjectures-biology-grants/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/anthropic-claude-conjectures-biology-grants/</guid>
+<pubDate>Sat, 19 Dec 2026 13:50:00 GMT</pubDate>
+<description>Anthropic gathered possible discoveries that Claude agents pulled from genome and protein data into Claude Conjectures, and opened grants for researchers who will test them.</description>
+</item>
+<item>
+<title>Gemini Helium arrives with a 1M-token window and free access</title>
+<link>https://corvuscollective.co/en/news/daily/gemini-helium-announced/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/gemini-helium-announced/</guid>
+<pubDate>Sat, 19 Dec 2026 13:50:00 GMT</pubDate>
+<description>Google has announced Gemini Helium, a model available through the API and AI Studio and open to free users too.</description>
+</item>
+<item>
+<title>ChatGPT’s voice chat now watches through your camera with GPT-Live-1.2</title>
+<link>https://corvuscollective.co/en/news/daily/chatgpt-voice-gpt-live-1-2-live-video/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/chatgpt-voice-gpt-live-1-2-live-video/</guid>
+<pubDate>Sat, 19 Dec 2026 13:50:00 GMT</pubDate>
+<description>OpenAI’s GPT-Live-1.2 brings the camera and phone screen into ChatGPT voice conversations, and the assistant keeps watching while it talks.</description>
+</item>
+<item>
+<title>A fake recruiter’s coding test opened the path to 1Password customer records</title>
+<link>https://corvuscollective.co/en/news/daily/fake-recruiter-coding-test-1password-customer-records/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/fake-recruiter-coding-test-1password-customer-records/</guid>
+<pubDate>Sat, 19 Dec 2026 13:50:00 GMT</pubDate>
+<description>1Password says its November breach began with a fake interview test sent to a developer, and the attacker copied customer account records while encrypted vaults were not taken.</description>
+</item>
+<item>
+<title>What you tell Muse now travels to Facebook and Instagram as an interest summary</title>
+<link>https://corvuscollective.co/en/news/daily/muse-chat-summaries-facebook-instagram-ads/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/muse-chat-summaries-facebook-instagram-ads/</guid>
+<pubDate>Sat, 19 Dec 2026 11:49:00 GMT</pubDate>
+<description>Meta’s new Interests connector passes summaries of Muse chats to Facebook and Instagram, with ad personalization starting no earlier than 31 March.</description>
+</item>
+<item>
+<title>NemesIIS flaw reportedly opens DOJ emergency alert system to hackers</title>
+<link>https://corvuscollective.co/en/news/daily/doj-emergency-alert-system-nemesiis-breach/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/doj-emergency-alert-system-nemesiis-breach/</guid>
+<pubDate>Sat, 19 Dec 2026 11:25:00 GMT</pubDate>
+<description>The NemesIIS flaw has reportedly reached the US Justice Department’s emergency alert system, and Gambit Security says the accessed databases appear to hold phone numbers and text communications.</description>
+</item>
+<item>
+<title>Chipotle asks followers to finish Nathan Fielder’s 13-year-old gift card request</title>
+<link>https://corvuscollective.co/en/news/daily/chipotle-fielder-13-year-old-gift-card-request/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/chipotle-fielder-13-year-old-gift-card-request/</guid>
+<pubDate>Sat, 19 Dec 2026 11:23:00 GMT</pubDate>
+<description>Chipotle has revived Nathan Fielder’s 2013 Twitter wish to see gift card reactions, and followers’ videos will be gathered into a single film.</description>
+</item>
+<item>
+<title>Meta’s Muse Video 2 generates clips with sound, up to 30 seconds</title>
+<link>https://corvuscollective.co/en/news/daily/meta-muse-video-2-sound-video-30-seconds/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/meta-muse-video-2-sound-video-30-seconds/</guid>
+<pubDate>Fri, 18 Dec 2026 07:06:00 GMT</pubDate>
+<description>Meta introduced Muse Video 2, which makes clips of up to 30 seconds with audio matched to the picture, along with the image model Muse Image 2.</description>
+</item>
+<item>
+<title>Claude now types what you say, and translates speech live in beta</title>
+<link>https://corvuscollective.co/en/news/daily/claude-quick-write-dictation-live-translation-beta/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/claude-quick-write-dictation-live-translation-beta/</guid>
+<pubDate>Fri, 18 Dec 2026 07:06:00 GMT</pubDate>
+<description>Anthropic has given Claude a shortcut-driven voice dictation feature called Quick Write, and live translation has started in beta on mobile.</description>
+</item>
+<item>
+<title>Mistral 5 family opens with two previews: Nano and Flash</title>
+<link>https://corvuscollective.co/en/news/daily/mistral-5-nano-flash-preview/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/mistral-5-nano-flash-preview/</guid>
+<pubDate>Fri, 18 Dec 2026 05:56:00 GMT</pubDate>
+<description>Mistral AI kicked off its Mistral 5 family with Nano and Flash previews, at 95 and 422 billion parameters, built together with NVIDIA.</description>
+</item>
+<item>
+<title>ChatGPT lands on Apple Watch, but only to talk with your Dot</title>
+<link>https://corvuscollective.co/en/news/daily/chatgpt-apple-watch-app-works-only-with-dot/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/chatgpt-apple-watch-app-works-only-with-dot/</guid>
+<pubDate>Fri, 18 Dec 2026 05:56:00 GMT</pubDate>
+<description>OpenAI’s Apple Watch app handles texting and voice calls with the personal assistant Dot, while regular ChatGPT chats stay off the watch.</description>
+</item>
+<item>
+<title>Cisco firewall VPN bug rated 10.0 is being used in real attacks</title>
+<link>https://corvuscollective.co/en/news/daily/cisco-firewall-vpn-flaw-rated-10-exploited/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/cisco-firewall-vpn-flaw-rated-10-exploited/</guid>
+<pubDate>Fri, 18 Dec 2026 05:56:00 GMT</pubDate>
+<description>Cisco says CVE-2026-131524, a flaw in the VPN web server of its ASA and FTD firewalls, is under active attack, while fixed releases have been out since September.</description>
+</item>
+<item>
+<title>Older Macs get a patch wave: 200-plus flaws closed in Tahoe and Sequoia</title>
+<link>https://corvuscollective.co/en/news/daily/older-macs-patch-wave-tahoe-sequoia-200-flaws/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/older-macs-patch-wave-tahoe-sequoia-200-flaws/</guid>
+<pubDate>Thu, 17 Dec 2026 09:28:00 GMT</pubDate>
+<description>Apple issued two separate updates for Macs that stayed off macOS 27, and together they patch over 200 security flaws.</description>
+</item>
+<item>
+<title>Meta starts nudging US teens to take breaks on Instagram and Facebook</title>
+<link>https://corvuscollective.co/en/news/daily/meta-teen-accounts-break-reminders-us/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/meta-teen-accounts-break-reminders-us/</guid>
+<pubDate>Thu, 17 Dec 2026 09:26:00 GMT</pubDate>
+<description>Teens now see a break reminder after 15 minutes of nonstop scrolling, and February brings a daily time cap, Night Mode and School Mode.</description>
+</item>
+<item>
+<title>Nineteen Firefox add-ons dressed as diagnostic tools went after business bank logins</title>
+<link>https://corvuscollective.co/en/news/daily/19-firefox-add-ons-posing-as-diagnostic-tools-went-after-business/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/19-firefox-add-ons-posing-as-diagnostic-tools-went-after-business/</guid>
+<pubDate>Thu, 17 Dec 2026 08:14:00 GMT</pubDate>
+<description>Socket reports that 19 add-ons in Mozilla’s official store, styled as diagnostic helpers, were built to harvest passwords and one-time codes from Banco do Brasil’s corporate customers.</description>
+</item>
+<item>
+<title>Safari visual search and three new Siri accents land in iOS 27.4 beta 1</title>
+<link>https://corvuscollective.co/en/news/daily/ios-27-4-beta-1-safari-visual-search-siri-voices/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/ios-27-4-beta-1-safari-visual-search-siri-voices/</guid>
+<pubDate>Thu, 17 Dec 2026 08:12:00 GMT</pubDate>
+<description>iOS 27.4 beta 1 is in developers’ hands, bringing photo-based search to Safari and pace and expressiveness controls to Siri AI voices in three more English accents.</description>
+</item>
+<item>
+<title>Apple puts Siri Recap and Live Rewind for Apple Watch on hold</title>
+<link>https://corvuscollective.co/en/news/daily/apple-watch-siri-recap-live-rewind-on-hold/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/apple-watch-siri-recap-live-rewind-on-hold/</guid>
+<pubDate>Wed, 16 Dec 2026 06:01:00 GMT</pubDate>
+<description>Apple left two AI features out of the 27.3 updates, so Siri Recap and Live Rewind for now live only in beta builds.</description>
+</item>
+<item>
+<title>Migros’s Money Yemek card works from store aisles to restaurant tables</title>
+<link>https://corvuscollective.co/en/news/daily/migros-money-yemek-card-store-aisles-to-restaurant-tables/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/migros-money-yemek-card-store-aisles-to-restaurant-tables/</guid>
+<pubDate>Wed, 16 Dec 2026 06:01:00 GMT</pubDate>
+<description>Migros introduced Money Yemek, a corporate meal card built on MoneyPay’s technology, and it works at partner restaurants and cafes as well as in Migros stores.</description>
+</item>
+<item>
+<title>NemesIIS flaw lets a single request run code on IIS servers</title>
+<link>https://corvuscollective.co/en/news/daily/nemesiis-flaw-single-request-code-execution-iis/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/nemesiis-flaw-single-request-code-execution-iis/</guid>
+<pubDate>Tue, 15 Dec 2026 11:17:00 GMT</pubDate>
+<description>Microsoft patched the NemesIIS flaw (CVE-2026-142748) on 8 December 2026, a bug that lets an unauthenticated attacker execute code on IIS servers running ASP.NET.</description>
+</item>
+<item>
+<title>Siri AI learns Turkish as iOS 27.3 lands on iPhone</title>
+<link>https://corvuscollective.co/en/news/daily/siri-ai-learns-turkish-ios-27-3-iphone/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/siri-ai-learns-turkish-ios-27-3-iphone/</guid>
+<pubDate>Tue, 15 Dec 2026 11:12:00 GMT</pubDate>
+<description>Apple’s iOS 27.3 adds Turkish to Siri AI, and the assistant runs on the iPhone 15 Pro, the iPhone 16 series, the iPhone Air and the iPhone Duo.</description>
+</item>
+<item>
+<title>Google’s Gemini Agent phones businesses and books appointments for you</title>
+<link>https://corvuscollective.co/en/news/daily/gemini-agent-phones-businesses-and-books-appointments/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/gemini-agent-phones-businesses-and-books-appointments/</guid>
+<pubDate>Tue, 15 Dec 2026 10:16:00 GMT</pubDate>
+<description>Google’s new Gemini Agent runs from a single chat and can ring businesses for a user to ask about stock or set up an appointment.</description>
+</item>
+<item>
+<title>ChatGPT’s Mac app learns to work your screen by voice with Skydive</title>
+<link>https://corvuscollective.co/en/news/daily/openai-skydive-chatgpt-mac-voice-computer-control/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/openai-skydive-chatgpt-mac-voice-computer-control/</guid>
+<pubDate>Tue, 15 Dec 2026 10:13:00 GMT</pubDate>
+<description>OpenAI added Skydive to the ChatGPT Mac app, an interface that runs the computer by voice or typing and, by the company’s own measurement, reacts 17 times faster in its default mode than current computer use.</description>
+</item>
+<item>
+<title>A 9.1-rated Vite dev server bug lands on CISA’s exploited-flaws list</title>
+<link>https://corvuscollective.co/en/news/daily/vite-dev-server-flaw-added-to-cisa-kev-catalog/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/vite-dev-server-flaw-added-to-cisa-kev-catalog/</guid>
+<pubDate>Tue, 15 Dec 2026 09:51:00 GMT</pubDate>
+<description>CISA has listed a critical remote code execution weakness in Vite’s development server as exploited, and Unit 42 says it has seen real attacks.</description>
+</item>
+<item>
+<title>Gemini’s new Agent tab compiles your morning rundown and handles sign-ins and shopping</title>
+<link>https://corvuscollective.co/en/news/daily/gemini-agent-tab-morning-rundown-sign-ins-and-purchases/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/gemini-agent-tab-morning-rundown-sign-ins-and-purchases/</guid>
+<pubDate>Tue, 15 Dec 2026 09:36:00 GMT</pubDate>
+<description>Google added an Agent tab to the Gemini app that bundles a daily briefing, sign-ins, and purchases into one thread, while Gemini Live moved to a new model.</description>
+</item>
+<item>
+<title>WhatsApp tries sending photos and video without compression in beta</title>
+<link>https://corvuscollective.co/en/news/daily/whatsapp-uncompressed-photo-video-android-beta-test/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/whatsapp-uncompressed-photo-video-android-beta-test/</guid>
+<pubDate>Mon, 14 Dec 2026 07:41:00 GMT</pubDate>
+<description>An option in WhatsApp’s Android beta lets media travel at its original quality, and a limited group of users is testing it now.</description>
+</item>
+<item>
+<title>Four prizes for Audi in London, Nuvolari named production car of the year</title>
+<link>https://corvuscollective.co/en/news/daily/audi-nuvolari-production-car-of-the-year-four-prizes-london/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/audi-nuvolari-production-car-of-the-year-four-prizes-london/</guid>
+<pubDate>Mon, 14 Dec 2026 06:55:00 GMT</pubDate>
+<description>Audi came away from a London ceremony with four prizes, and the Nuvolari, named production car of the year, sits behind three of them.</description>
+</item>
+<item>
+<title>Gemini Live now lets you type without hanging up the call</title>
+<link>https://corvuscollective.co/en/news/daily/gemini-live-typing-while-talking/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/gemini-live-typing-while-talking/</guid>
+<pubDate>Mon, 14 Dec 2026 06:53:00 GMT</pubDate>
+<description>Google has started rolling out a redesigned Gemini Live on Android and iOS, so a voice session can stay open while you type a question.</description>
+</item>
+<item>
+<title>Two accounts opened student records at Aydın Adnan Menderes University</title>
+<link>https://corvuscollective.co/en/news/daily/adu-data-breach-two-accounts-student-records/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/adu-data-breach-two-accounts-student-records/</guid>
+<pubDate>Sun, 13 Dec 2026 13:07:00 GMT</pubDate>
+<description>KVKK announced that unauthorized parties reached data on students, graduates and applicants at Aydın Adnan Menderes University, and the number of affected people is still unknown.</description>
+</item>
+<item>
+<title>Palo Alto Firewalls Face Live Attacks Through a SAML Bug</title>
+<link>https://corvuscollective.co/en/news/daily/palo-alto-pan-os-saml-flaw-exploited/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/palo-alto-pan-os-saml-flaw-exploited/</guid>
+<pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
+<description>Palo Alto Networks says CVE-2026-0342 in PAN-OS is being used in real attacks, and CISA has put the flaw on its list of exploited vulnerabilities.</description>
+</item>
+<item>
+<title>SharePoint flaw abused two months before its fix, while NetScaler gets a bootkit that outlasts upgrades</title>
+<link>https://corvuscollective.co/en/news/daily/sharepoint-flaw-abused-before-patch-netscaler-bootkit/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/sharepoint-flaw-abused-before-patch-netscaler-bootkit/</guid>
+<pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
+<description>Google and Mandiant say the Plume Castle group used an unpatched SharePoint flaw and placed a bootkit on NetScaler appliances that survives firmware upgrades.</description>
+</item>
+<item>
+<title>Chaos ransomware’s dark web extortion sites seized in international operation</title>
+<link>https://corvuscollective.co/en/news/daily/chaos-ransomware-dark-web-extortion-sites-seized/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/chaos-ransomware-dark-web-extortion-sites-seized/</guid>
+<pubDate>Sun, 13 Dec 2026 11:59:00 GMT</pubDate>
+<description>German authorities announced that an international operation seized the leak and extortion websites of the Chaos gang, which they link to more than 670 victims.</description>
+</item>
+<item>
+<title>Microsoft rushes a fix for an IIS flaw attackers are already using</title>
+<link>https://corvuscollective.co/en/news/daily/microsoft-emergency-patch-exploited-iis-flaw-cve-2026-105519/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/microsoft-emergency-patch-exploited-iis-flaw-cve-2026-105519/</guid>
+<pubDate>Sat, 12 Dec 2026 09:17:00 GMT</pubDate>
+<description>Microsoft issued an unscheduled update for CVE-2026-105519 in IIS while it was being exploited, and CISA set a 13 December 2026 deadline for federal agencies.</description>
+</item>
+<item>
+<title>GitHub’s May breach reached customer records, with 4,300 repos copied</title>
+<link>https://corvuscollective.co/en/news/daily/github-may-attack-customer-records-4300-repositories/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/github-may-attack-customer-records-4300-repositories/</guid>
+<pubDate>Sat, 12 Dec 2026 09:14:00 GMT</pubDate>
+<description>GitHub confirmed that the roughly 4,300 internal repositories copied in the May attack held limited customer information, and it has notified the enterprise customers affected.</description>
+</item>
+<item>
+<title>YouTube lands on Android Auto, but videos play only while parked</title>
+<link>https://corvuscollective.co/en/news/daily/youtube-reaches-android-auto-video-only-when-parked/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/youtube-reaches-android-auto-video-only-when-parked/</guid>
+<pubDate>Fri, 11 Dec 2026 20:22:00 GMT</pubDate>
+<description>YouTube is rolling out on Android Auto in stages, and videos run only while the car is parked, shutting off as soon as it moves.</description>
+</item>
+<item>
+<title>YouTube cuts fully AI-made songs out of subscription payouts</title>
+<link>https://corvuscollective.co/en/news/daily/youtube-fully-ai-songs-subscription-payouts/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/youtube-fully-ai-songs-subscription-payouts/</guid>
+<pubDate>Fri, 11 Dec 2026 19:20:00 GMT</pubDate>
+<description>YouTube will leave songs made entirely by AI out of artist payouts from subscription revenue, and gives artists a tool to hunt for imitations of their voice.</description>
+</item>
+<item>
+<title>HBO Max opens a cheaper ad-supported plan in Türkiye</title>
+<link>https://corvuscollective.co/en/news/daily/hbo-max-turkiye-ad-supported-plan-199-90-tl/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/hbo-max-turkiye-ad-supported-plan-199-90-tl/</guid>
+<pubDate>Fri, 11 Dec 2026 18:19:00 GMT</pubDate>
+<description>HBO Max launched an ad-supported plan in Türkiye at 199,90 TL a month, with 159,90 TL for the first three months for new members who join by 7 January.</description>
+</item>
+<item>
+<title>Vodafone stops counting Facebook against data for over-65s</title>
+<link>https://corvuscollective.co/en/news/daily/vodafone-super65-facebook-free-of-data-quota/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/vodafone-super65-facebook-free-of-data-quota/</guid>
+<pubDate>Fri, 11 Dec 2026 18:16:00 GMT</pubDate>
+<description>Vodafone has added a Süper65 package that keeps Facebook use out of the mobile data quota for customers aged 65 and over.</description>
+</item>
+<item>
+<title>Meta’s Muse agent can now work with Xero, HubSpot and Adobe</title>
+<link>https://corvuscollective.co/en/news/daily/meta-muse-small-business-new-connectors-xero-hubspot-adobe/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/meta-muse-small-business-new-connectors-xero-hubspot-adobe/</guid>
+<pubDate>Fri, 11 Dec 2026 10:33:00 GMT</pubDate>
+<description>Meta added connectors such as Xero, HubSpot and Adobe to Muse for Small Business, and users choose which accounts get shared.</description>
+</item>
+<item>
+<title>Buy without leaving the ad: Google puts UCP checkout inside YouTube</title>
+<link>https://corvuscollective.co/en/news/daily/youtube-ads-ucp-checkout-google/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/youtube-ads-ucp-checkout-google/</guid>
+<pubDate>Fri, 11 Dec 2026 10:30:00 GMT</pubDate>
+<description>Google has brought UCP-powered checkout to YouTube ads, so viewers on a phone or a TV can pay with Google Pay right inside the ad.</description>
+</item>
+<item>
+<title>Apache 2.4.72 patches a critical HTTP/2 bug and 13 other flaws</title>
+<link>https://corvuscollective.co/en/news/daily/apache-2-4-72-patches-critical-http2-flaw/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/apache-2-4-72-patches-critical-http2-flaw/</guid>
+<pubDate>Fri, 11 Dec 2026 00:14:00 GMT</pubDate>
+<description>Apache HTTP Server 2.4.72 repairs a critical flaw in mod_http2 along with 13 more security problems, the second critical HTTP/2 fix within four weeks.</description>
+</item>
+<item>
+<title>HashiCorp pulls HCP Terraform offline after unauthorized access</title>
+<link>https://corvuscollective.co/en/news/daily/hashicorp-suspends-hcp-terraform-unauthorized-access/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/hashicorp-suspends-hcp-terraform-unauthorized-access/</guid>
+<pubDate>Fri, 11 Dec 2026 00:14:00 GMT</pubDate>
+<description>IBM-owned HashiCorp disclosed unauthorized access to HCP Terraform and suspended the hosted service, adding the incident to a bulletin opened days earlier over its CI systems.</description>
+</item>
+<item>
+<title>Google AI Ultra now reaches Amp, OpenCode and other coding agents in a 30-day pilot</title>
+<link>https://corvuscollective.co/en/news/daily/google-ai-ultra-gemini-4-third-party-coding-agents-pilot/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/google-ai-ultra-gemini-4-third-party-coding-agents-pilot/</guid>
+<pubDate>Thu, 10 Dec 2026 11:33:00 GMT</pubDate>
+<description>Google opened a 30-day pilot so Ultra subscribers can try Gemini 4 models in Amp, OpenCode and other outside coding agents.</description>
+</item>
+<item>
+<title>NemesIIS: Microsoft patches ASP.NET flaw reachable with one HTTP request</title>
+<link>https://corvuscollective.co/en/news/daily/nemesiis-aspnet-flaw-single-http-request-patched/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/nemesiis-aspnet-flaw-single-http-request-patched/</guid>
+<pubDate>Thu, 10 Dec 2026 11:09:00 GMT</pubDate>
+<description>Microsoft closed the NemesIIS flaw, scored 9.8, in its December updates, and a researcher found it with help from OpenAI’s Daybreak models.</description>
+</item>
+<item>
+<title>Microsoft’s December patch batch tops 1,329 flaws, two already hit by attacks</title>
+<link>https://corvuscollective.co/en/news/daily/microsoft-december-patch-tuesday-1329-flaws-two-exploited/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/microsoft-december-patch-tuesday-1329-flaws-two-exploited/</guid>
+<pubDate>Thu, 10 Dec 2026 11:03:00 GMT</pubDate>
+<description>Microsoft’s December 2026 Patch Tuesday update fixed 1,329 security vulnerabilities, and two publications say two of them are under active exploitation.</description>
+</item>
+<item>
+<title>UK sets out cyber action plan: ransomware payment ban and £2.5 billion for offensive operations</title>
+<link>https://corvuscollective.co/en/news/daily/uk-national-cyber-action-plan-ransomware-payment-ban-offensive-cyber/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/uk-national-cyber-action-plan-ransomware-payment-ban-offensive-cyber/</guid>
+<pubDate>Wed, 09 Dec 2026 10:14:00 GMT</pubDate>
+<description>On 9 December 2026 the UK unveiled its National Cyber Action Plan, pairing a ransomware payment ban and Computer Misuse Act reform with funding for offensive cyber work.</description>
+</item>
+<item>
+<title>CISA lists an actively exploited Exchange flaw as Microsoft offers a stopgap</title>
+<link>https://corvuscollective.co/en/news/daily/cisa-exchange-flaw-kev-microsoft-stopgap/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/cisa-exchange-flaw-kev-microsoft-stopgap/</guid>
+<pubDate>Wed, 09 Dec 2026 09:45:00 GMT</pubDate>
+<description>CVE-2026-145693, a 9.3 CVSS flaw in Microsoft Exchange Server, has entered CISA’s exploited vulnerabilities catalog, and Microsoft confirmed attacks.</description>
+</item>
+<item>
+<title>TeamViewer patches CVSS 10.0 flaw chain tied to remote code execution</title>
+<link>https://corvuscollective.co/en/news/daily/teamviewer-patches-cvss-10-flaw-chain/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/teamviewer-patches-cvss-10-flaw-chain/</guid>
+<pubDate>Wed, 09 Dec 2026 09:40:00 GMT</pubDate>
+<description>TeamViewer closed a vulnerability chain scored CVSS 10.0 with updates for every supported platform, and says it has seen no sign of attacks so far.</description>
+</item>
+<item>
+<title>Google DeepMind wants a director to bring ads to Gemini</title>
+<link>https://corvuscollective.co/en/news/daily/google-deepmind-seeks-director-for-gemini-ads/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/google-deepmind-seeks-director-for-gemini-ads/</guid>
+<pubDate>Tue, 08 Dec 2026 07:49:00 GMT</pubDate>
+<description>A Google DeepMind job posting seeks an engineering director to take charge of bringing advertising to the Gemini app.</description>
+</item>
+<item>
+<title>Meta opens its Muse AI agent to adults across the EU</title>
+<link>https://corvuscollective.co/en/news/daily/meta-opens-muse-ai-agent-to-eu-adults/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/meta-opens-muse-ai-agent-to-eu-adults/</guid>
+<pubDate>Tue, 08 Dec 2026 07:27:00 GMT</pubDate>
+<description>Muse, Meta's personal AI agent that can shop, book and fill in forms for you, went live for adult users in the EU on 7 December 2026.</description>
+</item>
+<item>
+<title>Exchange webmail zero-day turns an opened email into running code; no patch yet</title>
+<link>https://corvuscollective.co/en/news/daily/exchange-webmail-zero-day-no-patch-yet/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/exchange-webmail-zero-day-no-patch-yet/</guid>
+<pubDate>Tue, 08 Dec 2026 07:27:00 GMT</pubDate>
+<description>Microsoft disclosed a newly exploited flaw in Outlook Web Access on self-hosted Exchange; a permanent fix is not out, but an interim mitigation is.</description>
+</item>
+<item>
+<title>Greek tax portal dark for nearly three hours as cyberattack probe goes on</title>
+<link>https://corvuscollective.co/en/news/daily/greek-tax-portal-offline-three-hours-cyberattack-probe/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/greek-tax-portal-offline-three-hours-cyberattack-probe/</guid>
+<pubDate>Mon, 07 Dec 2026 14:55:00 GMT</pubDate>
+<description>Greece’s tax portal went offline on Saturday for nearly three hours while authorities look into an attack on government systems.</description>
+</item>
+<item>
+<title>YouTube Insights gives advertisers a beta look at paid and organic reach overlap</title>
+<link>https://corvuscollective.co/en/news/daily/youtube-insights-paid-organic-reach-beta/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/youtube-insights-paid-organic-reach-beta/</guid>
+<pubDate>Sun, 06 Dec 2026 08:23:00 GMT</pubDate>
+<description>Google has opened YouTube Insights as the successor to Insights Finder, bringing rising trends, creators and brand reach into a single tool.</description>
+</item>
+<item>
+<title>Gemini 4 Live speaks in 0.39 seconds as Translate covers 70+ languages</title>
+<link>https://corvuscollective.co/en/news/daily/gemini-4-live-first-audio-039-seconds/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/gemini-4-live-first-audio-039-seconds/</guid>
+<pubDate>Sat, 05 Dec 2026 16:56:00 GMT</pubDate>
+<description>Google says Gemini 4 Live now delivers first audio after 0.39 seconds, while Live Translate begins translating in under two seconds.</description>
+</item>
+<item>
+<title>AI tools used to breach DoorDash, user contact details exposed</title>
+<link>https://corvuscollective.co/en/news/daily/doordash-breached-with-ai-tools-user-contact-details-exposed/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/doordash-breached-with-ai-tools-user-contact-details-exposed/</guid>
+<pubDate>Sat, 05 Dec 2026 16:56:00 GMT</pubDate>
+<description>DoorDash disclosed a November intrusion carried out with AI tools that reached user information, mostly contact details such as names, emails and phone numbers.</description>
+</item>
+<item>
+<title>WhatsApp group chats reach outside apps in Europe, with Balsio first through the door</title>
+<link>https://corvuscollective.co/en/news/daily/whatsapp-group-chats-open-to-third-party-apps-in-europe/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/whatsapp-group-chats-open-to-third-party-apps-in-europe/</guid>
+<pubDate>Fri, 04 Dec 2026 18:40:00 GMT</pubDate>
+<description>After one-to-one chats last year, WhatsApp is now letting people on third-party apps in Europe start or join group conversations, beginning with Balsio.</description>
+</item>
+<item>
+<title>Lunex Stealer reaches Europe’s hospitality firms through a Windows script that skips MSI</title>
+<link>https://corvuscollective.co/en/news/daily/lunex-stealer-european-hospitality-script-chain/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/lunex-stealer-european-hospitality-script-chain/</guid>
+<pubDate>Fri, 04 Dec 2026 18:38:00 GMT</pubDate>
+<description>Lunex Stealer, once spread through fake Cloudflare checks and MSI packages, is now hitting European hospitality businesses via a script chain that never touches an installer, according to ThreatDown.</description>
+</item>
+<item>
+<title>TZRat malware lets attackers watch Android screens live without asking the user</title>
+<link>https://corvuscollective.co/en/news/daily/tzrat-android-malware-streams-screens-without-consent/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/tzrat-android-malware-streams-screens-without-consent/</guid>
+<pubDate>Fri, 04 Dec 2026 18:30:00 GMT</pubDate>
+<description>Found by ESET, TZRat turns Android's own developer tooling against the phone, streaming the victim's screen to attackers with no consent dialog and no recording indicator.</description>
+</item>
+<item>
+<title>Card numbers and CVV codes copied from Cleverbridge’s checkout platform</title>
+<link>https://corvuscollective.co/en/news/daily/cleverbridge-payment-card-data-copied/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/cleverbridge-payment-card-data-copied/</guid>
+<pubDate>Tue, 24 Nov 2026 10:58:00 GMT</pubDate>
+<description>Cleverbridge, the company behind checkout pages for many software brands, confirmed that a third party copied stored card data, including the numbers, expiration details and CVV codes.</description>
+</item>
+<item>
+<title>Munich’s Agile Robots raises $500 million led by SoftBank at an $8.5 billion valuation</title>
+<link>https://corvuscollective.co/en/news/daily/agile-robots-500m-softbank/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/agile-robots-500m-softbank/</guid>
+<pubDate>Sun, 22 Nov 2026 20:40:00 GMT</pubDate>
+<description>The physical AI company, which makes everything from robotic arms to humanoids, plans to grow in the US and add production capacity.</description>
+</item>
+<item>
+<title>Turkish-founded each::labs raises $7 million to build generative media infrastructure</title>
+<link>https://corvuscollective.co/en/news/daily/eachlabs-7m-seed-generative-media/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/eachlabs-7m-seed-generative-media/</guid>
+<pubDate>Sun, 22 Nov 2026 20:39:00 GMT</pubDate>
+<description>The round, co-led by Revo Capital and the EBRD, will fund in-house models and a studio for a platform that bundles more than 600 image, video and audio models.</description>
+</item>
+<item>
+<title>Alibaba’s AI cloud grows 53% as capital spending jumps 60%</title>
+<link>https://corvuscollective.co/en/news/daily/alibaba-ai-cloud-september-quarter/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/alibaba-ai-cloud-september-quarter/</guid>
+<pubDate>Sun, 22 Nov 2026 20:38:00 GMT</pubDate>
+<description>Alibaba’s AI-related product revenue posted triple-digit growth for a thirteenth straight quarter, while customer management revenue in e-commerce fell.</description>
+</item>
+<item>
+<title>UK chip startup Fractile tops a £5 billion valuation before shipping its first chip</title>
+<link>https://corvuscollective.co/en/news/daily/fractile-720m-ai-chip-round/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/fractile-720m-ai-chip-round/</guid>
+<pubDate>Sun, 22 Nov 2026 20:37:00 GMT</pubDate>
+<description>Britain’s sovereign AI fund joined Fractile’s $720 million Series C, and the company plans to ship its first chips in 2027.</description>
+</item>
+<item>
+<title>Nvidia’s quarterly revenue hits $115.8 billion as Vera Rubin racks start shipping</title>
+<link>https://corvuscollective.co/en/news/daily/nvidia-q3-fiscal-2027-vera-rubin/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/nvidia-q3-fiscal-2027-vera-rubin/</guid>
+<pubDate>Sun, 22 Nov 2026 20:36:00 GMT</pubDate>
+<description>Nvidia’s data centre revenue grew 110% in a year, and the company expects $130 billion in revenue next quarter.</description>
+</item>
+<item>
+<title>European Parliament calls for identity and likeness rights in the EU Charter</title>
+<link>https://corvuscollective.co/en/news/daily/european-parliament-likeness-rights-resolution/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/european-parliament-likeness-rights-resolution/</guid>
+<pubDate>Sun, 22 Nov 2026 20:35:00 GMT</pubDate>
+<description>Parliament’s resolution on AI is a call rather than a law, but it puts protection of personal identity and likeness as a fundamental right on the EU agenda.</description>
+</item>
+<item>
+<title>US moves to put remote access to advanced AI chips through overseas data centres under licence</title>
+<link>https://corvuscollective.co/en/news/daily/us-remote-access-ai-chip-rule/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/us-remote-access-ai-chip-rule/</guid>
+<pubDate>Sun, 22 Nov 2026 20:34:00 GMT</pubDate>
+<description>A new export rule requires licences for data centres renting compute to firms from restricted countries and formally scraps the 2025 AI Diffusion Rule.</description>
+</item>
+<item>
+<title>New York’s attorney general sets up a dedicated unit, ASSET, to enforce AI laws</title>
+<link>https://corvuscollective.co/en/news/daily/new-york-ag-asset-ai-unit/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/new-york-ag-asset-ai-unit/</guid>
+<pubDate>Sun, 22 Nov 2026 20:33:00 GMT</pubDate>
+<description>The new unit will enforce the RAISE Act from January 2027, and the office’s toolkit includes a law requiring disclosure of synthetic performers in ads.</description>
+</item>
+<item>
+<title>Australia plans mandatory safety rules and a new regulator for frontier AI firms</title>
+<link>https://corvuscollective.co/en/news/daily/australia-frontier-ai-safety-law/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/australia-frontier-ai-safety-law/</guid>
+<pubDate>Sun, 22 Nov 2026 20:32:00 GMT</pubDate>
+<description>The Albanese government will legislate six obligations for frontier model companies that want to operate in Australia, including independent evaluation and rapid incident reporting.</description>
+</item>
+<item>
+<title>Four nonprofits ask a court to freeze advanced AI work at five companies</title>
+<link>https://corvuscollective.co/en/news/daily/nonprofits-sue-to-freeze-frontier-ai/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/nonprofits-sue-to-freeze-frontier-ai/</guid>
+<pubDate>Sun, 22 Nov 2026 20:31:00 GMT</pubDate>
+<description>A coalition including Public Citizen has sued Anthropic, Google, Meta, OpenAI and SpaceXSI in San Francisco, seeking a halt to more capable models.</description>
+</item>
+<item>
+<title>Microsoft Advertising rebuilds its bidding models and calls it the biggest upgrade in a decade</title>
+<link>https://corvuscollective.co/en/news/daily/microsoft-advertising-bidding-models/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/microsoft-advertising-bidding-models/</guid>
+<pubDate>Sun, 22 Nov 2026 20:29:00 GMT</pubDate>
+<description>Microsoft said it rebuilt the prediction model behind automated bidding, which now adjusts to targets faster.</description>
+</item>
+<item>
+<title>Did AI make the sale? IAB publishes a shared framework for who gets the credit</title>
+<link>https://corvuscollective.co/en/news/daily/iab-ai-era-attribution-blueprint/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/iab-ai-era-attribution-blueprint/</guid>
+<pubDate>Sun, 22 Nov 2026 20:28:00 GMT</pubDate>
+<description>IAB’s new framework sorts every sale into human-owned, AI-assisted or AI-executed and asks for evidence behind any credit claim.</description>
+</item>
+<item>
+<title>AppsFlyer’s first agent that acts changes Apple Ads bids, but the marketer signs off</title>
+<link>https://corvuscollective.co/en/news/daily/appsflyer-apple-ads-agent/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/appsflyer-apple-ads-agent/</guid>
+<pubDate>Sun, 22 Nov 2026 20:27:00 GMT</pubDate>
+<description>AppsFlyer announced an agent that recommends Apple Ads keyword bids and applies them after approval, along with new MCP tools.</description>
+</item>
+<item>
+<title>Is ChatGPT getting your brand wrong? Sitecore’s MarketingIQ drafts the fix</title>
+<link>https://corvuscollective.co/en/news/daily/sitecore-marketingiq/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/sitecore-marketingiq/</guid>
+<pubDate>Sun, 22 Nov 2026 20:26:00 GMT</pubDate>
+<description>Sitecore introduced MarketingIQ, which drafts corrections from approved content when a brand is missing or outdated in AI answers.</description>
+</item>
+<item>
+<title>Fish Audio’s Live 3 listens while it talks, having learned when to stop from human chats</title>
+<link>https://corvuscollective.co/en/news/daily/fish-audio-live-3/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/fish-audio-live-3/</guid>
+<pubDate>Sun, 22 Nov 2026 20:25:00 GMT</pubDate>
+<description>Fish Audio released Live 3, a voice model that keeps listening while it speaks and decides for itself whether to stop or carry on when interrupted.</description>
+</item>
+<item>
+<title>ElevenLabs Scribe v3 makes fewer mistakes in 102 languages and now tells live speakers apart</title>
+<link>https://corvuscollective.co/en/news/daily/elevenlabs-scribe-v3/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/elevenlabs-scribe-v3/</guid>
+<pubDate>Sun, 22 Nov 2026 20:24:00 GMT</pubDate>
+<description>ElevenLabs released two new transcription models for recorded and live audio, and the live version can separate speakers for the first time.</description>
+</item>
+<item>
+<title>Suno moves onto the Ableton timeline as Bridge writes parts that fit your session</title>
+<link>https://corvuscollective.co/en/news/daily/suno-bridge-ableton/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/suno-bridge-ableton/</guid>
+<pubDate>Sun, 22 Nov 2026 20:23:00 GMT</pubDate>
+<description>Suno’s beta app Bridge generates instrument and vocal parts that match an Ableton Live 12 session’s tempo and key and drops them straight onto the timeline.</description>
+</item>
+<item>
+<title>Spotify’s AI DJ gets nine new voices, and listeners can now tell it to stop talking</title>
+<link>https://corvuscollective.co/en/news/daily/spotify-dj-nine-new-voices/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/spotify-dj-nine-new-voices/</guid>
+<pubDate>Sun, 22 Nov 2026 20:22:00 GMT</pubDate>
+<description>Spotify added nine English and Spanish voices to its AI DJ, plus a setting that switches off the chatter between songs.</description>
+</item>
+<item>
+<title>DeepL’s new Aure voice model carries tone, not just words, across languages</title>
+<link>https://corvuscollective.co/en/news/daily/deepl-aure-voice-translation/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/deepl-aure-voice-translation/</guid>
+<pubDate>Sun, 22 Nov 2026 20:21:00 GMT</pubDate>
+<description>Cologne-based DeepL unveiled Aure, which tracks a speaker’s tone, emphasis and pace in real time and carries them into translated speech.</description>
+</item>
+<item>
+<title>Adobe opens Premiere and After Effects project files to outside AI agents</title>
+<link>https://corvuscollective.co/en/news/daily/adobe-premiere-after-effects-agents-mcp/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/adobe-premiere-after-effects-agents-mcp/</guid>
+<pubDate>Sun, 22 Nov 2026 20:20:00 GMT</pubDate>
+<description>At Adobe MAX, Premiere gained a new colour system, and local MCP integrations in preview will let outside agents work directly in project files.</description>
+</item>
+<item>
+<title>Meituan's open avatar model aims to keep a face steady through talking videos past ten minutes</title>
+<link>https://corvuscollective.co/en/news/daily/meituan-longcat-video-avatar-1-6/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/meituan-longcat-video-avatar-1-6/</guid>
+<pubDate>Sun, 22 Nov 2026 20:19:00 GMT</pubDate>
+<description>China's Meituan released the audio-driven avatar model LongCat-Video-Avatar 1.6 under the MIT licence, saying it cuts identity drift in long narration.</description>
+</item>
+<item>
+<title>Suno now shoots the video too: Visuals makes 15-second clips that follow a song's structure and lyrics</title>
+<link>https://corvuscollective.co/en/news/daily/suno-visuals-music-video/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/suno-visuals-music-video/</guid>
+<pubDate>Sun, 22 Nov 2026 20:18:00 GMT</pubDate>
+<description>AI music service Suno opened a video tool on web and mobile that tracks a song's structure and lip-syncs to the vocals.</description>
+</item>
+<item>
+<title>An open world model from Abu Dhabi: PAN 2 turns a written action into 20 seconds of video</title>
+<link>https://corvuscollective.co/en/news/daily/mbzuai-pan-2-open-world-model/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/mbzuai-pan-2-open-world-model/</guid>
+<pubDate>Sun, 22 Nov 2026 20:17:00 GMT</pubDate>
+<description>MBZUAI's Institute of Foundation Models released PAN 2, which predicts what happens next in a scene, with weights and training code.</description>
+</item>
+<item>
+<title>Runway opens its video-predicting world model to robots: Praxis-1 now has open weights</title>
+<link>https://corvuscollective.co/en/news/daily/runway-praxis-1-open-weights/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/runway-praxis-1-open-weights/</guid>
+<pubDate>Sun, 22 Nov 2026 20:16:00 GMT</pubDate>
+<description>Runway, best known for video generation, released the 27-billion-parameter Praxis-1 under Apache 2.0, putting the claim that video models learn physics to work on robots.</description>
+</item>
+<item>
+<title>AMD's Nitro-P skips the compression layer and paints images directly in pixels</title>
+<link>https://corvuscollective.co/en/news/daily/amd-nitro-p-pixel-space-image-model/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/amd-nitro-p-pixel-space-image-model/</guid>
+<pubDate>Sun, 22 Nov 2026 20:15:00 GMT</pubDate>
+<description>AMD opened up a 679-million-parameter, VAE-free image model with weights and training code; its one-step version turns out 90 images a second at 512 pixels on a single MI300X.</description>
+</item>
+<item>
+<title>MiniMax's open-weight H3-Image draws in 4K, but its licence shuts out the US and EU</title>
+<link>https://corvuscollective.co/en/news/daily/minimax-h3-image-open-weights/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/minimax-h3-image-open-weights/</guid>
+<pubDate>Sun, 22 Nov 2026 20:13:00 GMT</pubDate>
+<description>China's MiniMax released weights for an image model built on its H3 model; the speed claims are big and the terms of use are narrow.</description>
+</item>
+<item>
+<title>Microsoft's MAI Image 2.7 tops an editing leaderboard and undercuts on price</title>
+<link>https://corvuscollective.co/en/news/daily/microsoft-mai-image-2-7-canvas/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/microsoft-mai-image-2-7-canvas/</guid>
+<pubDate>Sun, 22 Nov 2026 20:12:00 GMT</pubDate>
+<description>Microsoft AI put two new image models and Canvas, a region-by-region editing workspace, into preview, saying the model costs a fifth as much as GPT Image 2.6 Sunburst.</description>
+</item>
+<item>
+<title>Adobe's Firefly Design puts design, animation and 3D on one canvas</title>
+<link>https://corvuscollective.co/en/news/daily/adobe-firefly-design-creative-agent/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/adobe-firefly-design-creative-agent/</guid>
+<pubDate>Sun, 22 Nov 2026 20:11:00 GMT</pubDate>
+<description>Firefly Design and a new creative agent, shown at Adobe MAX, aim to pull scattered image tools into a single workspace.</description>
+</item>
+<item>
+<title>Chrome, Firefox and Edge hand coding agents the same web textbook</title>
+<link>https://corvuscollective.co/en/news/daily/modern-web-guidance-browsers/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/modern-web-guidance-browsers/</guid>
+<pubDate>Sun, 22 Nov 2026 20:10:00 GMT</pubDate>
+<description>Modern Web Guidance 1.0 loads current web platform knowledge and browser compatibility data into coding agents as skills.</description>
+</item>
+<item>
+<title>Expo rents coding agents cloud iPhone and Android simulators at 10 cents a minute</title>
+<link>https://corvuscollective.co/en/news/daily/expo-simulators-for-agents/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/expo-simulators-for-agents/</guid>
+<pubDate>Sun, 22 Nov 2026 20:09:00 GMT</pubDate>
+<description>Expo Simulators is generally available; agents run the app in the cloud and bring back recordings, screenshots and logs as proof.</description>
+</item>
+<item>
+<title>Alibaba moves Qoder’s agent engine into Qwen Code and open-sources it</title>
+<link>https://corvuscollective.co/en/news/daily/qwen-code-1-0-qoder-merge/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/qwen-code-1-0-qoder-merge/</guid>
+<pubDate>Sun, 22 Nov 2026 20:08:00 GMT</pubDate>
+<description>Qwen Code 1.0 Preview brings the agent harness built in Qoder to a terminal coding agent and lets developers embed it in their own products.</description>
+</item>
+<item>
+<title>Cursor Projects goes multiplayer, and teammates’ agents now talk to each other</title>
+<link>https://corvuscollective.co/en/news/daily/cursor-projects-multiplayer/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/cursor-projects-multiplayer/</guid>
+<pubDate>Sun, 22 Nov 2026 20:07:00 GMT</pubDate>
+<description>Cursor has opened Projects, its agent-fleet workspace, to teams, adding a shared task board, shared context and agent-to-agent coordination.</description>
+</item>
+<item>
+<title>Microsoft puts its own MAI Code 2 into Copilot: slightly behind rivals, far cheaper</title>
+<link>https://corvuscollective.co/en/news/daily/microsoft-mai-code-2/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/microsoft-mai-code-2/</guid>
+<pubDate>Sun, 22 Nov 2026 20:06:00 GMT</pubDate>
+<description>Microsoft unveiled MAI Code 2 and MAI Code 2 Flash at Ignite, claiming near-rival results at a much lower cost per task.</description>
+</item>
+<item>
+<title>Poland’s open model Bielik now covers 56 languages and gains agent skills</title>
+<link>https://corvuscollective.co/en/news/daily/bielik-3-1-poland-56-languages/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/bielik-3-1-poland-56-languages/</guid>
+<pubDate>Sun, 22 Nov 2026 20:05:00 GMT</pubDate>
+<description>SpeakLeash and ACK Cyfronet AGH’s 11-billion-parameter Bielik 3.1 grows from 32 to 56 languages and picks up agent skills.</description>
+</item>
+<item>
+<title>Thinking Machines releases its 594-billion-parameter Inkling 2 Small under Apache 2.0</title>
+<link>https://corvuscollective.co/en/news/daily/inkling-2-small-open-weights/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/inkling-2-small-open-weights/</guid>
+<pubDate>Sun, 22 Nov 2026 20:04:00 GMT</pubDate>
+<description>Thinking Machines Lab’s Inkling 2 Small is out with open weights; commercial use is allowed, but running it takes serious hardware.</description>
+</item>
+<item>
+<title>Baidu’s ERNIE 5.5 Flash preview puts Blender and FreeCAD skills up front</title>
+<link>https://corvuscollective.co/en/news/daily/baidu-ernie-5-5-flash-preview/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/baidu-ernie-5-5-flash-preview/</guid>
+<pubDate>Sun, 22 Nov 2026 20:03:00 GMT</pubDate>
+<description>Baidu has opened API access to ERNIE 5.5 Flash Preview for work ranging from game engines to CAD, and says the weights will follow under Apache 2.0.</description>
+</item>
+<item>
+<title>Gemini 4 Neon: Google slots a cheaper workhorse into the middle of its lineup</title>
+<link>https://corvuscollective.co/en/news/daily/gemini-4-neon-mid-tier/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/gemini-4-neon-mid-tier/</guid>
+<pubDate>Sun, 22 Nov 2026 20:02:00 GMT</pubDate>
+<description>Google has released Gemini 4 Neon, sitting between Hydrogen and Carbon; the pitch is near-flagship work at a lower cost per task.</description>
+</item>
+<item>
+<title>Alibaba’s Qwen4-Max arrives with 2.4 trillion parameters, but the weights stay locked</title>
+<link>https://corvuscollective.co/en/news/daily/qwen4-max-closed-weights/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/qwen4-max-closed-weights/</guid>
+<pubDate>Sun, 22 Nov 2026 20:01:00 GMT</pubDate>
+<description>Alibaba has made its new flagship Qwen4-Max generally available; the big model is closed, and open weights are promised only for smaller siblings.</description>
+</item>
+<item>
+<title>OpenAI releases GPT-6.2 Astra and GPT-6.2 Sol</title>
+<link>https://corvuscollective.co/en/news/daily/openai-gpt-6-2-astra-and-sol/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/openai-gpt-6-2-astra-and-sol/</guid>
+<pubDate>Sun, 22 Nov 2026 15:43:00 GMT</pubDate>
+<description>On 17 November OpenAI introduced two models: GPT-6.2 Astra for demanding projects and GPT-6.2 Sol for everyday work.</description>
+</item>
+<item>
+<title>Google DeepMind opens its Genie 4 world model to AI Ultra subscribers</title>
+<link>https://corvuscollective.co/en/news/daily/google-deepmind-genie-4/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/google-deepmind-genie-4/</guid>
+<pubDate>Sun, 22 Nov 2026 15:43:00 GMT</pubDate>
+<description>Google DeepMind made Genie 4 available through Project Genie on 18 November.</description>
+</item>
+<item>
+<title>Google publishes advice on running A/B tests in Google Ads</title>
+<link>https://corvuscollective.co/en/news/daily/google-ads-ab-testing-advice/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/google-ads-ab-testing-advice/</guid>
+<pubDate>Sun, 22 Nov 2026 15:43:00 GMT</pubDate>
+<description>On 19 November Google posted a guide, drawn from an Ads Decoded podcast episode, on setting up A/B tests in Google Ads.</description>
+</item>
+<item>
+<title>European Commission seeks feedback on its fundamental rights assessment template</title>
+<link>https://corvuscollective.co/en/news/daily/eu-fundamental-rights-impact-assessment-template/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/eu-fundamental-rights-impact-assessment-template/</guid>
+<pubDate>Sun, 22 Nov 2026 15:43:00 GMT</pubDate>
+<description>On 16 November the European Commission published a draft template for the fundamental rights impact assessment required by Article 27 of the EU AI Act.</description>
+</item>
+<item>
+<title>Issue 01: Two new models, a world in the browser, an EU template and ad testing</title>
+<link>https://corvuscollective.co/en/news/issue-01/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/issue-01/</guid>
+<pubDate>Sun, 22 Nov 2026 10:00:00 GMT</pubDate>
+<description>OpenAI releases GPT-6.2 Astra and GPT-6.2 Sol. Google DeepMind opens its Genie 4 world model to AI Ultra subscribers. European Commission seeks feedback on its fundamental rights assessment template. Google publishes advice on running A/B tests in Google Ads.</description>
+</item>
+</channel>
+</rss>

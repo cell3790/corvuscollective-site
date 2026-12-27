@@ -1,0 +1,1 @@
+var e=document.querySelectorAll(`.rv`);if(e.length&&`IntersectionObserver`in window&&!matchMedia(`(prefers-reduced-motion: reduce)`).matches){document.documentElement.classList.add(`rv-js`);let t=new IntersectionObserver(e=>{for(let n of e)n.isIntersecting&&(n.target.classList.add(`rv-on`),t.unobserve(n.target))},{threshold:.12});e.forEach(e=>t.observe(e))}

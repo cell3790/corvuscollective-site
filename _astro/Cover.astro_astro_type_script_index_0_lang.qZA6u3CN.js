@@ -1,0 +1,1 @@
+var e=document.querySelectorAll(`[data-cover]`);if(e.length&&`IntersectionObserver`in window){let t=new IntersectionObserver(e=>{for(let n of e)n.isIntersecting&&(n.target.classList.add(`cv-on`),t.unobserve(n.target))},{threshold:.25});e.forEach(e=>t.observe(e))}else e.forEach(e=>e.classList.add(`cv-on`));
