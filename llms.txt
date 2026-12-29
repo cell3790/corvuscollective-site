@@ -16,6 +16,16 @@
 
 ## Rehberler
 - [Bütün rehberler](https://corvuscollective.co/haber/rehber/)
+- [ChatGPT Go, Plus ve Pro farkı: hangi plan gerekli?](https://corvuscollective.co/haber/rehber/chatgpt-go-plus-pro-farki/): ChatGPT Go, Plus ve Pro farkı: 28 Aralık 2026 tarihli fiyatlar, Türkiye App Store tutarları, sınırlar, reklam, iade ve plan seçme adımları.
+- [Claude nedir, nasıl kullanılır? Projeler ve Artifacts](https://corvuscollective.co/haber/rehber/claude-nasil-kullanilir/): Claude nedir, nasıl kullanılır: ilk sohbet, Projeler, Artifacts, uzun belge yükleme, görsel ve Claude Code farkı. 28 Aralık 2026 tarihli bilgiler.
+- [NotebookLM (Gemini Notebook) nasıl kullanılır?](https://corvuscollective.co/haber/rehber/notebooklm-nasil-kullanilir/): NotebookLM nasıl kullanılır: kaynak yükleme, alıntıyı yerinde bulma, YouTube videosu ekleme, Türkçe sesli özet, hazır komutlar ve ücretsiz sınırlar.
+- [Vibe coding nedir? Lovable, Cursor (Grok Build), Claude Code](https://corvuscollective.co/haber/rehber/vibe-coding-nedir-hangi-arac/): Vibe coding nedir, hangi araçla başlanır? Lovable, Cursor (yeni adıyla Grok Build) ve Claude Code farkı, ücretler, kredi harcama ve güvenlik kontrolü.
+- [Yapay zekâ ile sunum hazırlama: konu başlığından slayta](https://corvuscollective.co/haber/rehber/yapay-zeka-ile-sunum-hazirlama/): Yapay zekâ ile sunum hazırlama: iskelet çıkarma, araç seçimi, Word'den slayta geçiş, fazla yazıyı azaltma, konuşmacı notu ve grafik verisi kontrolü.
+- [DeepSeek, Grok ve Meta AI: diğer asistanlar ne işe yarar?](https://corvuscollective.co/haber/rehber/deepseek-grok-meta-ai-farki/): DeepSeek, Grok ve Meta AI hangi işe uyar, ücreti ne, verileriniz nereye gider? Türkiye'deki erişim durumu, WhatsApp adımları ve yerli seçenekler.
+- [Kod bilmeden yapay zekâ ile web sitesi yapma: adım adım](https://corvuscollective.co/haber/rehber/kod-bilmeden-yapay-zeka-web-sitesi/): Kod bilmeden tanıtım sitesi kurma: hazırlık listesi, dört yol, güncel ücretler, kopyalanacak komutlar, telefon kontrolü ve Google'a ekleme.
+- [Ücretsiz yapay zekâ eğitimi ve sertifika: nereden alınır?](https://corvuscollective.co/haber/rehber/ucretsiz-yapay-zeka-egitimi-sertifika/): Ücretsiz yapay zekâ eğitimi veren resmî adresler, hangisinin belge verdiği, BTK Akademi'nin sınav koşulu ve paralı kurs almadan önce bakılacaklar.
+- [Yapay zekâ dedektörleri güvenilir mi? Sonuç nasıl okunur?](https://corvuscollective.co/haber/rehber/yapay-zeka-dedektorleri-guvenilir-mi/): Yapay zekâ dedektörleri neden yanılır, Türkçe için ne biliniyor? Haksız işaretlenen öğrenci ve karar verecek öğretmen için kaynaklı rehber.
+- [Yapay zekâ ile çeviri: DeepL mi ChatGPT mi?](https://corvuscollective.co/haber/rehber/yapay-zeka-ile-ceviri-deepl-chatgpt/): Belge çevirisinde DeepL, tona ve bağlama göre metinde ChatGPT. Dosya sınırları, terim listesi, hazır komutlar ve anlam kaymasını yakalama yolu.
 - [ChatGPT nasıl kullanılır? İlk sohbetten dosyaya](https://corvuscollective.co/haber/rehber/chatgpt-nasil-kullanilir/): ChatGPT nasıl kullanılır: ilk sohbet, hesapsız deneme, Türkçe menü, web araması, dosya yükleme ve sohbet paylaşma adımları. 26 Aralık 2026 tarihli.
 - [Metni Türkçe sese çevirme: doğal seslendirme](https://corvuscollective.co/haber/rehber/metni-turkce-sese-cevirme/): Metni doğal Türkçe sese çevirme adımları: ses seçimi, vurgu, duraklama, sayı ve kısaltma okutma, ücretsiz planlarda ticari kullanım koşulları.
 - [Sora kapandı: Veo, Kling ve Runway arasında seçim](https://corvuscollective.co/haber/rehber/sora-alternatifi-video-yapay-zeka/): Sora kapandı, yerine ne kullanılır? Veo, Kling ve Runway'in süre, ses, kredi ve kullanım izni farkları; bir dakikalık video için kredi hesabı.
@@ -37,6 +47,12 @@
 - [ChatGPT, Gemini ve Claude: eğitimi kapatma ve saklama süresi](https://corvuscollective.co/haber/rehber/yapay-zeka-sohbet-verisi-egitim-kapatma-saklama-suresi/): Sohbetlerinizin model eğitiminde kullanılmasını kapatma adımları ve ayar kapalıyken ChatGPT, Gemini ve Claude'un veriyi ne kadar tuttuğu.
 
 ## Haber
+- [Springer Nature siber olay sonrası sistemlerini kapattı](https://corvuscollective.co/haber/gunluk/springer-nature-siber-olay-sistemleri-kapatti/)
+- [Claude Desktop’taki Umber Finch için Anthropic: Bu bir testti](https://corvuscollective.co/haber/gunluk/claude-desktop-umber-finch-modulu-test-aciklamasi/)
+- [SK hynix 32 GB’lık HBM4E belleği seri üretime taşıdı](https://corvuscollective.co/haber/gunluk/sk-hynix-hbm4e-8-katmanli-seri-uretim/)
+- [WhatsApp’ta konfeti emojisi ekrana 2027 disko topu getiriyor](https://corvuscollective.co/haber/gunluk/whatsapp-konfeti-emojisi-2027-disko-topu/)
+- [Maçkolik, Mynet’i alacağına karşılık satın alıyor](https://corvuscollective.co/haber/gunluk/mackolik-mynet-i-alacagina-karsilik-satin-aliyor/)
+- [Vodafone UK’de 25.000’den az müşteriyi etkileyen ihlali doğruladı](https://corvuscollective.co/haber/gunluk/vodafone-uk-25000-musteri-veri-ihlali/)
 - [Google, Debian’ın anacron paketinde root arka kapısı buldu](https://corvuscollective.co/haber/gunluk/google-debian-anacron-root-arka-kapisi/)
 - [Nexi’de veri ihlali: kart bilgileri ve bazı CVV kodları çalındı](https://corvuscollective.co/haber/gunluk/nexi-veri-ihlali-kart-bilgileri-bazi-cvv-kodlari/)
 - [WhatsApp bire bir sohbetlere kuantum sonrası şifreleme katmanı ekliyor](https://corvuscollective.co/haber/gunluk/whatsapp-bire-bir-sohbetlere-kuantum-sonrasi-katman/)
@@ -187,6 +203,16 @@
 - [Privacy policy](https://corvuscollective.co/en/privacy/)
 - [Terms of use](https://corvuscollective.co/en/terms/)
 - [All guides](https://corvuscollective.co/en/news/guides/)
+- [ChatGPT Go vs Plus vs Pro: which plan do you need?](https://corvuscollective.co/en/news/guides/chatgpt-go-vs-plus-vs-pro/): ChatGPT Go vs Plus vs Pro: prices read on 28 December 2026, usage limits, ads, refunds and a simple way to work out which plan you need.
+- [What is Claude and how do you use it? Projects, Artifacts](https://corvuscollective.co/en/news/guides/how-to-use-claude-projects-artifacts/): What Claude is and how to use it: your first chat, Projects, Artifacts, long documents, images and Claude Code. Checked on 28 December 2026.
+- [How to use NotebookLM (now Gemini Notebook)](https://corvuscollective.co/en/news/guides/how-to-use-notebooklm-gemini-notebook/): How to use NotebookLM: add sources, trace a citation, import a YouTube video, make an audio overview, copy ready prompts and check the free limits.
+- [What is vibe coding? Lovable, Cursor (Grok Build), Claude Code](https://corvuscollective.co/en/news/guides/what-is-vibe-coding-which-tool/): What is vibe coding, and which tool should you start with? Lovable, Cursor (now Grok Build) and Claude Code compared on price, credits and safety.
+- [How to make a presentation with AI: from topic to slides](https://corvuscollective.co/en/news/guides/make-a-presentation-with-ai/): How to make a presentation with AI: build an outline, choose a tool, turn a Word file into slides, cut text, write speaker notes and check chart data.
+- [DeepSeek, Grok and Meta AI: what is each one good for?](https://corvuscollective.co/en/news/guides/deepseek-grok-meta-ai-compared/): What DeepSeek, Grok and Meta AI suit, what they cost, where your data goes, how access stands in Türkiye, and how to reset Meta AI in WhatsApp.
+- [Build a website with AI without coding: step by step](https://corvuscollective.co/en/news/guides/build-a-website-with-ai-without-coding/): Build a small business site without code: what to prepare, four routes, current prices, prompts to copy, phone checks and getting it into Google.
+- [Free AI courses with certificates: where to find them](https://corvuscollective.co/en/news/guides/free-ai-courses-with-certificates/): Free AI courses from official providers, which ones give a certificate, what BTK Akademi in Türkiye requires, and what to check before you pay.
+- [Are AI detectors reliable? How to read the result](https://corvuscollective.co/en/news/guides/are-ai-detectors-reliable/): Why AI detectors get it wrong, what is known about Turkish texts, and what a flagged student or a teacher making the call can do next. With sources.
+- [AI translation: DeepL or ChatGPT?](https://corvuscollective.co/en/news/guides/ai-translation-deepl-or-chatgpt/): DeepL for files that must keep their layout, ChatGPT for tone and context. File limits, glossaries, ready prompts and ways to catch shifts in meaning.
 - [How to use ChatGPT: from your first chat to your first file](https://corvuscollective.co/en/news/guides/how-to-use-chatgpt/): How to use ChatGPT: start a chat, try it without an account, change the menu language, search the web, upload a file and share a conversation.
 - [Turkish text to speech: how to get a natural voiceover](https://corvuscollective.co/en/news/guides/turkish-text-to-speech-natural-voiceover/): How to turn a script into natural Turkish speech: choosing a voice, pauses, numbers and abbreviations, plus what free plans allow for commercial work.
 - [Sora has shut down: choosing between Veo, Kling and Runway](https://corvuscollective.co/en/news/guides/sora-alternatives-veo-kling-runway/): Sora is closed, so what now? How Veo, Kling and Runway differ on length, sound, credits and usage rights, with the credit cost of one minute.
@@ -206,6 +232,12 @@
 - [Remove ChatGPT, Claude and Gemini access to Gmail and Drive](https://corvuscollective.co/en/news/guides/remove-chatgpt-claude-gemini-access-gmail-google-drive/): Steps to disconnect ChatGPT, Claude and Gemini from Gmail and Drive, check the permission in your Google Account, and clear what is left behind.
 - [Fake job interview? How to check a coding test repo safely](https://corvuscollective.co/en/news/guides/fake-job-interview-coding-test-check-repo-safely/): Files to read before running a recruiter's GitHub project, the VS Code and npm settings that matter, and what to do if you already ran it.
 - [Turn off AI training in ChatGPT, Gemini and Claude: what stays](https://corvuscollective.co/en/news/guides/turn-off-ai-training-chat-retention-chatgpt-gemini-claude/): How to stop your chats being used for model training, and how long ChatGPT, Gemini and Claude still keep them once the setting is off.
+- [Springer Nature pulls systems offline after cyber incident](https://corvuscollective.co/en/news/daily/springer-nature-pulls-systems-offline-after-cyber-incident/)
+- [Anthropic calls Claude Desktop’s Umber Finch check a test](https://corvuscollective.co/en/news/daily/anthropic-calls-claude-desktop-umber-finch-check-a-test/)
+- [SK hynix puts 32 GB HBM4E memory into mass production](https://corvuscollective.co/en/news/daily/sk-hynix-starts-8-layer-hbm4e-mass-production/)
+- [WhatsApp’s party popper reaction now drops a 2027 disco ball](https://corvuscollective.co/en/news/daily/whatsapp-party-popper-2027-disco-ball/)
+- [Maçkolik takes Mynet, paid from a Mediazz receivable](https://corvuscollective.co/en/news/daily/mackolik-buys-mynet-against-receivable/)
+- [Vodafone confirms breach hitting fewer than 25,000 UK customers](https://corvuscollective.co/en/news/daily/vodafone-uk-breach-fewer-than-25000-customers/)
 - [Google finds a root backdoor hidden in Debian’s anacron package](https://corvuscollective.co/en/news/daily/google-finds-root-backdoor-in-debian-anacron/)
 - [Nexi data breach: stolen card data includes some CVV codes](https://corvuscollective.co/en/news/daily/nexi-data-breach-card-details-some-cvv-codes/)
 - [WhatsApp adds a post-quantum encryption layer to one-to-one chats](https://corvuscollective.co/en/news/daily/whatsapp-adds-post-quantum-layer-to-one-to-one-chats/)
