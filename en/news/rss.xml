@@ -7,6 +7,13 @@
 <description>News from AI, technology, cybersecurity and the digital world every day: facts checked against two sources, a separate Corvus view and a weekly issue.</description>
 <language>en</language>
 <item>
+<title>Breaking: Google confirms code from two Gemini 4 models was stolen</title>
+<link>https://corvuscollective.co/en/news/daily/google-confirms-gemini-4-model-code-stolen/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/google-confirms-gemini-4-model-code-stolen/</guid>
+<pubDate>Tue, 29 Dec 2026 23:50:00 GMT</pubDate>
+<description>Google says it has seen no signs of unauthorized access to user data; what the attacker copied on 24 and 25 December was code from Gemini 4 Hydrogen and Gemini 4 Carbon, held in a testing environment.</description>
+</item>
+<item>
 <title>Springer Nature pulls systems offline after cyber incident</title>
 <link>https://corvuscollective.co/en/news/daily/springer-nature-pulls-systems-offline-after-cyber-incident/</link>
 <guid isPermaLink="true">https://corvuscollective.co/en/news/daily/springer-nature-pulls-systems-offline-after-cyber-incident/</guid>
