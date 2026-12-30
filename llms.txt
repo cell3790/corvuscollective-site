@@ -47,6 +47,7 @@
 - [ChatGPT, Gemini ve Claude: eğitimi kapatma ve saklama süresi](https://corvuscollective.co/haber/rehber/yapay-zeka-sohbet-verisi-egitim-kapatma-saklama-suresi/): Sohbetlerinizin model eğitiminde kullanılmasını kapatma adımları ve ayar kapalıyken ChatGPT, Gemini ve Claude'un veriyi ne kadar tuttuğu.
 
 ## Haber
+- [Son dakika: Altman, Amodei, Musk, Pichai ve Zuckerberg 9 Şubat’ta Kongre’de dinlenecek](https://corvuscollective.co/haber/gunluk/bes-yapay-zeka-yoneticisi-kongrede-dinlenecek/)
 - [Son dakika: Google doğruladı, iki Gemini 4 modelinin kodu çalındı](https://corvuscollective.co/haber/gunluk/google-gemini-4-model-kodu-calindi/)
 - [Springer Nature siber olay sonrası sistemlerini kapattı](https://corvuscollective.co/haber/gunluk/springer-nature-siber-olay-sistemleri-kapatti/)
 - [Claude Desktop’taki Umber Finch için Anthropic: Bu bir testti](https://corvuscollective.co/haber/gunluk/claude-desktop-umber-finch-modulu-test-aciklamasi/)
@@ -233,6 +234,7 @@
 - [Remove ChatGPT, Claude and Gemini access to Gmail and Drive](https://corvuscollective.co/en/news/guides/remove-chatgpt-claude-gemini-access-gmail-google-drive/): Steps to disconnect ChatGPT, Claude and Gemini from Gmail and Drive, check the permission in your Google Account, and clear what is left behind.
 - [Fake job interview? How to check a coding test repo safely](https://corvuscollective.co/en/news/guides/fake-job-interview-coding-test-check-repo-safely/): Files to read before running a recruiter's GitHub project, the VS Code and npm settings that matter, and what to do if you already ran it.
 - [Turn off AI training in ChatGPT, Gemini and Claude: what stays](https://corvuscollective.co/en/news/guides/turn-off-ai-training-chat-retention-chatgpt-gemini-claude/): How to stop your chats being used for model training, and how long ChatGPT, Gemini and Claude still keep them once the setting is off.
+- [Breaking: Altman, Amodei, Musk, Pichai and Zuckerberg to face Congress on 9 February](https://corvuscollective.co/en/news/daily/five-ai-ceos-to-testify-before-congress/)
 - [Breaking: Google confirms code from two Gemini 4 models was stolen](https://corvuscollective.co/en/news/daily/google-confirms-gemini-4-model-code-stolen/)
 - [Springer Nature pulls systems offline after cyber incident](https://corvuscollective.co/en/news/daily/springer-nature-pulls-systems-offline-after-cyber-incident/)
 - [Anthropic calls Claude Desktop’s Umber Finch check a test](https://corvuscollective.co/en/news/daily/anthropic-calls-claude-desktop-umber-finch-check-a-test/)
