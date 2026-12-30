@@ -81,14 +81,14 @@
 <link>https://corvuscollective.co/en/news/daily/google-finds-root-backdoor-in-debian-anacron/</link>
 <guid isPermaLink="true">https://corvuscollective.co/en/news/daily/google-finds-root-backdoor-in-debian-anacron/</guid>
 <pubDate>Sun, 27 Dec 2026 10:16:00 GMT</pubDate>
-<description>A Google researcher disclosed a root-level backdoor hiding inside Debian’s anacron; a user with local access can execute a payload with root rights, and Ubuntu 26.10 is affected as well.</description>
+<description>A Google researcher disclosed a root-level backdoor hiding inside Debian’s anacron; a user with local access can execute one specific payload with root rights. Ubuntu 26.10 is affected as well; Debian 13, the stable release, is not.</description>
 </item>
 <item>
 <title>Nexi data breach: stolen card data includes some CVV codes</title>
 <link>https://corvuscollective.co/en/news/daily/nexi-data-breach-card-details-some-cvv-codes/</link>
 <guid isPermaLink="true">https://corvuscollective.co/en/news/daily/nexi-data-breach-card-details-some-cvv-codes/</guid>
 <pubDate>Sun, 27 Dec 2026 10:16:00 GMT</pubDate>
-<description>Nexi says attackers got into its systems, which it noticed on 10 December 2026, and stole card details and payment transaction data, plus CVV codes for a small subset of those affected.</description>
+<description>Nexi says attackers got into one of its systems, which it noticed on 10 December 2026, and stole card data from about 42,000 transactions, plus CVV codes in a small number of cases.</description>
 </item>
 <item>
 <title>WhatsApp adds a post-quantum encryption layer to one-to-one chats</title>

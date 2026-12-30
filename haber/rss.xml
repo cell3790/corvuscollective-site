@@ -70,7 +70,7 @@
 <description>Maçkolik, MynetSPV’nin bütün paylarını yaklaşık 450 milyon 180 bin TL’lik bedelle alıyor; tutar Mediazz’dan olan nakit alacakla kapatılacak.</description>
 </item>
 <item>
-<title>Vodafone UK’de 25.000’den az müşteriyi etkileyen ihlali doğruladı</title>
+<title>Vodafone, Birleşik Krallık’ta 25.000’den az müşteriyi etkileyen ihlali doğruladı</title>
 <link>https://corvuscollective.co/haber/gunluk/vodafone-uk-25000-musteri-veri-ihlali/</link>
 <guid isPermaLink="true">https://corvuscollective.co/haber/gunluk/vodafone-uk-25000-musteri-veri-ihlali/</guid>
 <pubDate>Tue, 29 Dec 2026 11:36:00 GMT</pubDate>
@@ -81,14 +81,14 @@
 <link>https://corvuscollective.co/haber/gunluk/google-debian-anacron-root-arka-kapisi/</link>
 <guid isPermaLink="true">https://corvuscollective.co/haber/gunluk/google-debian-anacron-root-arka-kapisi/</guid>
 <pubDate>Sun, 27 Dec 2026 10:16:00 GMT</pubDate>
-<description>Google araştırmacısı, Debian’ın anacron paketinde yerel erişimi olan birinin root yetkisiyle yük çalıştırmasına izin veren bir arka kapı bildirdi; Ubuntu 26.10 da etkilendi.</description>
+<description>Google araştırmacısı, Debian’ın anacron paketinde yerel erişimi olan birinin belirli bir kodu root yetkisiyle çalıştırmasına izin veren bir arka kapı bildirdi; Ubuntu 26.10 da etkilendi, kararlı sürüm Debian 13 etkilenmedi.</description>
 </item>
 <item>
 <title>Nexi’de veri ihlali: kart bilgileri ve bazı CVV kodları çalındı</title>
 <link>https://corvuscollective.co/haber/gunluk/nexi-veri-ihlali-kart-bilgileri-bazi-cvv-kodlari/</link>
 <guid isPermaLink="true">https://corvuscollective.co/haber/gunluk/nexi-veri-ihlali-kart-bilgileri-bazi-cvv-kodlari/</guid>
 <pubDate>Sun, 27 Dec 2026 10:16:00 GMT</pubDate>
-<description>Nexi, 10 Aralık 2026’da fark ettiği yetkisiz erişimde kart bilgileri dahil ödeme işlem verilerinin ve sınırlı sayıda CVV kodunun çalındığını açıkladı.</description>
+<description>Nexi, 10 Aralık 2026’da fark ettiği yetkisiz erişimde yaklaşık 42.000 işleme ait kart verisinin ve sınırlı sayıda CVV kodunun çalındığını açıkladı.</description>
 </item>
 <item>
 <title>WhatsApp bire bir sohbetlere kuantum sonrası şifreleme katmanı ekliyor</title>
