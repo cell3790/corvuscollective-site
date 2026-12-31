@@ -52,6 +52,8 @@
 - [ChatGPT, Gemini ve Claude: eğitimi kapatma ve saklama süresi](https://corvuscollective.co/haber/rehber/yapay-zeka-sohbet-verisi-egitim-kapatma-saklama-suresi/): Sohbetlerinizin model eğitiminde kullanılmasını kapatma adımları ve ayar kapalıyken ChatGPT, Gemini ve Claude'un veriyi ne kadar tuttuğu.
 
 ## Haber
+- [SpaceX, Grok için Claude’dan mı yararlandı? NYT’nin iddiası](https://corvuscollective.co/haber/gunluk/spacex-grok-claude-nyt-iddiasi/)
+- [Son dakika: Snap 38 başsavcıyla uzlaştı, yaklaşık 350 milyon dolar ödeyecek, kusur kabul etmiyor](https://corvuscollective.co/haber/gunluk/snap-38-bassavciyla-uzlasti-genc-guvenligi/)
 - [Starlink terminalinin kontrolünü alan iki öğrenciye 100 bin dolar](https://corvuscollective.co/haber/gunluk/starlink-terminali-ele-geciren-iki-ogrenci-100-bin-dolar-aldi/)
 - [Anthropic, Claude masaüstündeki Umber Finch testini kapattı](https://corvuscollective.co/haber/gunluk/anthropic-claude-masaustu-umber-finch-testi-kapatildi/)
 - [Son dakika: Altman, Amodei, Musk, Pichai ve Zuckerberg 9 Şubat’ta Kongre’de dinlenecek](https://corvuscollective.co/haber/gunluk/bes-yapay-zeka-yoneticisi-kongrede-dinlenecek/)
@@ -246,6 +248,8 @@
 - [AI product photography: from phone shot to studio look](https://corvuscollective.co/en/news/guides/ai-product-photography/): AI product photos from a phone shot: light and angles, prompts that change only the background, shiny items, large batches and marketplace rules.
 - [Fake job interview? How to check a coding test repo safely](https://corvuscollective.co/en/news/guides/fake-job-interview-coding-test-check-repo-safely/): Files to read before running a recruiter's GitHub project, the VS Code and npm settings that matter, and what to do if you already ran it.
 - [Turn off AI training in ChatGPT, Gemini and Claude: what stays](https://corvuscollective.co/en/news/guides/turn-off-ai-training-chat-retention-chatgpt-gemini-claude/): How to stop your chats being used for model training, and how long ChatGPT, Gemini and Claude still keep them once the setting is off.
+- [SpaceX and Claude: NYT says Grok drew on Anthropic models](https://corvuscollective.co/en/news/daily/spacex-grok-claude-nyt-claim/)
+- [Breaking: Snap settles with 38 attorneys general, to pay about $350 million, admits no wrongdoing](https://corvuscollective.co/en/news/daily/snap-settles-38-attorneys-general-teen-safety/)
 - [Starlink dish taken over by two TU Wien students, $100,000 bounty](https://corvuscollective.co/en/news/daily/two-tu-wien-students-take-over-starlink-dish-100000-bounty/)
 - [Anthropic shuts down Umber Finch fingerprint test in Claude Desktop](https://corvuscollective.co/en/news/daily/anthropic-ends-umber-finch-fingerprint-test-claude-desktop/)
 - [Breaking: Altman, Amodei, Musk, Pichai and Zuckerberg to face Congress on 9 February](https://corvuscollective.co/en/news/daily/five-ai-ceos-to-testify-before-congress/)
