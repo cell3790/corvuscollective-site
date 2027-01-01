@@ -57,6 +57,7 @@
 - [ChatGPT, Gemini ve Claude: eğitimi kapatma ve saklama süresi](https://corvuscollective.co/haber/rehber/yapay-zeka-sohbet-verisi-egitim-kapatma-saklama-suresi/): Sohbetlerinizin model eğitiminde kullanılmasını kapatma adımları ve ayar kapalıyken ChatGPT, Gemini ve Claude'un veriyi ne kadar tuttuğu.
 
 ## Haber
+- [OpenAI, Google ve Meta artık kritik yapay zekâ olaylarını 72 saat içinde New York’a bildirmek zorunda](https://corvuscollective.co/haber/gunluk/new-york-raise-yasasi-72-saat/)
 - [Virginia siber tehditler nedeniyle 31 Aralık’ta olağanüstü hal ilan etti, Ulusal Muhafız göreve çağrıldı](https://corvuscollective.co/haber/gunluk/virginia-siber-tehdit-olaganustu-hal/)
 - [SpaceX, Grok için Claude’dan mı yararlandı? NYT’nin iddiası](https://corvuscollective.co/haber/gunluk/spacex-grok-claude-nyt-iddiasi/)
 - [Son dakika: Snap 38 başsavcıyla uzlaştı, yaklaşık 350 milyon dolar ödeyecek, kusur kabul etmiyor](https://corvuscollective.co/haber/gunluk/snap-38-bassavciyla-uzlasti-genc-guvenligi/)
@@ -259,6 +260,7 @@
 - [AI product photography: from phone shot to studio look](https://corvuscollective.co/en/news/guides/ai-product-photography/): AI product photos from a phone shot: light and angles, prompts that change only the background, shiny items, large batches and marketplace rules.
 - [Fake job interview? How to check a coding test repo safely](https://corvuscollective.co/en/news/guides/fake-job-interview-coding-test-check-repo-safely/): Files to read before running a recruiter's GitHub project, the VS Code and npm settings that matter, and what to do if you already ran it.
 - [Turn off AI training in ChatGPT, Gemini and Claude: what stays](https://corvuscollective.co/en/news/guides/turn-off-ai-training-chat-retention-chatgpt-gemini-claude/): How to stop your chats being used for model training, and how long ChatGPT, Gemini and Claude still keep them once the setting is off.
+- [OpenAI, Google and Meta must now report critical AI safety incidents to New York within 72 hours](https://corvuscollective.co/en/news/daily/new-york-raise-act-72-hour-ai-incident-reporting/)
 - [Virginia declared a state of emergency over cyber threats on 31 December and activated the National Guard](https://corvuscollective.co/en/news/daily/virginia-state-of-emergency-cyber-threats/)
 - [SpaceX and Claude: NYT says Grok drew on Anthropic models](https://corvuscollective.co/en/news/daily/spacex-grok-claude-nyt-claim/)
 - [Breaking: Snap settles with 38 attorneys general, to pay about $350 million, admits no wrongdoing](https://corvuscollective.co/en/news/daily/snap-settles-38-attorneys-general-teen-safety/)
