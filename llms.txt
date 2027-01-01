@@ -16,6 +16,11 @@
 
 ## Rehberler
 - [Bütün rehberler](https://corvuscollective.co/haber/rehber/)
+- [ChatGPT, Gemini ve Claude Türkçe nasıl yapılır?](https://corvuscollective.co/haber/rehber/chatgpt-gemini-claude-turkce-yapma/): ChatGPT, Gemini ve Claude'da menü, cevap ve ses dilini Türkçe yapma adımları, Claude menüsünde Türkçe yoksa ne yapılacağı ve hazır komutlar.
+- [ChatGPT hesabı silme ve sohbet geçmişini temizleme](https://corvuscollective.co/haber/rehber/chatgpt-hesap-silme-sohbet-gecmisi/): ChatGPT hesabını web, iPhone ve Android'de silme adımları; tek sohbeti, bütün geçmişi, görselleri ve hafızayı temizleme, önce iptal edilecek abonelik.
+- [ChatGPT nasıl indirilir? Telefon, Windows ve Mac](https://corvuscollective.co/haber/rehber/chatgpt-nasil-indirilir/): ChatGPT nasıl indirilir: iPhone, Android, Windows ve Mac için resmî adresler, sistem gereksinimleri, eski Classic sürümü ve sahte uygulamayı ayırma.
+- [Claude Code nedir, nasıl kurulur? İlk adımlar](https://corvuscollective.co/haber/rehber/claude-code-nedir-nasil-kurulur/): Claude Code nedir, Windows ve Mac'e nasıl kurulur? Kurulum komutları, gereken plan ve ücret, terminalsiz yol, ilk deneme ve sık görülen hatalar.
+- [Instagram ve WhatsApp'ta yapay zekâ kapatılır mı?](https://corvuscollective.co/haber/rehber/instagram-whatsapp-yapay-zeka-kapatma/): Meta AI'ı Instagram ve WhatsApp'tan kaldıran bir ayar baktığımız yardım sayfalarında yok. Kapatabildikleriniz, sohbet silme ve itiraz hakkı burada.
 - [Gemini nasıl kullanılır? Google hesabıyla ilk adımlar](https://corvuscollective.co/haber/rehber/gemini-nasil-kullanilir/): Gemini'yi Google hesabıyla açma, telefonda Asistan'ın yerini alması, Canvas ve Live adımları, ücretsiz sınırlar ve Türkiye'deki plan fiyatları.
 - [Microsoft Copilot: ücretsiz mi, Office'te ne yapar?](https://corvuscollective.co/haber/rehber/microsoft-copilot-ucretsiz-mi/): Microsoft Copilot ücretsiz mi, Word ve Excel'de hangi abonelikle çalışır? Türkiye fiyatları, lisans farkları, görünmeyen düğme ve kapatma adımları.
 - [n8n nedir, nasıl kullanılır? İlk iş akışı](https://corvuscollective.co/haber/rehber/n8n-nedir-nasil-kullanilir/): n8n nedir, ücretsiz mi, bulutta mı kendi bilgisayarınızda mı kurulur? Formdan Google E-Tablolar'a ilk akış, yapay zekâ adımı ve hata bulma.
@@ -52,6 +57,7 @@
 - [ChatGPT, Gemini ve Claude: eğitimi kapatma ve saklama süresi](https://corvuscollective.co/haber/rehber/yapay-zeka-sohbet-verisi-egitim-kapatma-saklama-suresi/): Sohbetlerinizin model eğitiminde kullanılmasını kapatma adımları ve ayar kapalıyken ChatGPT, Gemini ve Claude'un veriyi ne kadar tuttuğu.
 
 ## Haber
+- [Virginia siber tehditler nedeniyle 31 Aralık’ta olağanüstü hal ilan etti, Ulusal Muhafız göreve çağrıldı](https://corvuscollective.co/haber/gunluk/virginia-siber-tehdit-olaganustu-hal/)
 - [SpaceX, Grok için Claude’dan mı yararlandı? NYT’nin iddiası](https://corvuscollective.co/haber/gunluk/spacex-grok-claude-nyt-iddiasi/)
 - [Son dakika: Snap 38 başsavcıyla uzlaştı, yaklaşık 350 milyon dolar ödeyecek, kusur kabul etmiyor](https://corvuscollective.co/haber/gunluk/snap-38-bassavciyla-uzlasti-genc-guvenligi/)
 - [Starlink terminalinin kontrolünü alan iki öğrenciye 100 bin dolar](https://corvuscollective.co/haber/gunluk/starlink-terminali-ele-geciren-iki-ogrenci-100-bin-dolar-aldi/)
@@ -214,6 +220,11 @@
 - [Privacy policy](https://corvuscollective.co/en/privacy/)
 - [Terms of use](https://corvuscollective.co/en/terms/)
 - [All guides](https://corvuscollective.co/en/news/guides/)
+- [How to change the language in ChatGPT, Gemini and Claude](https://corvuscollective.co/en/news/guides/change-language-chatgpt-gemini-claude/): Where to change menu, reply and voice language in ChatGPT, Gemini and Claude, using Turkish as the example, with instructions you can copy.
+- [How to delete your ChatGPT account and clear chat history](https://corvuscollective.co/en/news/guides/delete-chatgpt-account-clear-chat-history/): Steps to delete a ChatGPT account on web, iPhone and Android, clear one chat or all of them, remove images and memories, and cancel billing first.
+- [How to download ChatGPT on phone, Windows and Mac](https://corvuscollective.co/en/news/guides/how-to-download-chatgpt/): How to download ChatGPT for iPhone, Android, Windows and Mac: official addresses, system requirements, the old Classic app and how to spot a fake.
+- [What is Claude Code and how do you install it?](https://corvuscollective.co/en/news/guides/what-is-claude-code-how-to-install/): What Claude Code is and how to install it on Windows and Mac: install commands, the plan you need, a no-terminal route, a first try and common errors.
+- [Can you turn off Meta AI on Instagram and WhatsApp?](https://corvuscollective.co/en/news/guides/turn-off-meta-ai-instagram-whatsapp/): The Meta help pages we read show no setting that removes Meta AI from Instagram or WhatsApp. Here is what you can limit, delete and formally object to.
 - [How to use Gemini: first steps with your Google account](https://corvuscollective.co/en/news/guides/how-to-use-gemini/): How to start with Gemini on a Google account, what replaced Google Assistant on phones, how Canvas and Live work, and what the free version limits.
 - [Is Microsoft Copilot free, and what does it do in Office?](https://corvuscollective.co/en/news/guides/is-microsoft-copilot-free/): Is Microsoft Copilot free, and which subscription puts it in Word and Excel? Licence differences, prices in Turkey, the missing button and turning it off.
 - [What is n8n and how do you use it? Your first workflow](https://corvuscollective.co/en/news/guides/what-is-n8n-first-workflow/): What n8n is, whether it is free, cloud or self-hosted, plus a first form to Google Sheets workflow, an AI step, error fixing and template safety.
@@ -248,6 +259,7 @@
 - [AI product photography: from phone shot to studio look](https://corvuscollective.co/en/news/guides/ai-product-photography/): AI product photos from a phone shot: light and angles, prompts that change only the background, shiny items, large batches and marketplace rules.
 - [Fake job interview? How to check a coding test repo safely](https://corvuscollective.co/en/news/guides/fake-job-interview-coding-test-check-repo-safely/): Files to read before running a recruiter's GitHub project, the VS Code and npm settings that matter, and what to do if you already ran it.
 - [Turn off AI training in ChatGPT, Gemini and Claude: what stays](https://corvuscollective.co/en/news/guides/turn-off-ai-training-chat-retention-chatgpt-gemini-claude/): How to stop your chats being used for model training, and how long ChatGPT, Gemini and Claude still keep them once the setting is off.
+- [Virginia declared a state of emergency over cyber threats on 31 December and activated the National Guard](https://corvuscollective.co/en/news/daily/virginia-state-of-emergency-cyber-threats/)
 - [SpaceX and Claude: NYT says Grok drew on Anthropic models](https://corvuscollective.co/en/news/daily/spacex-grok-claude-nyt-claim/)
 - [Breaking: Snap settles with 38 attorneys general, to pay about $350 million, admits no wrongdoing](https://corvuscollective.co/en/news/daily/snap-settles-38-attorneys-general-teen-safety/)
 - [Starlink dish taken over by two TU Wien students, $100,000 bounty](https://corvuscollective.co/en/news/daily/two-tu-wien-students-take-over-starlink-dish-100000-bounty/)
