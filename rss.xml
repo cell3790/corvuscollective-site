@@ -7,18 +7,25 @@
 <description>Yapay zekâ, teknoloji, siber güvenlik ve dijital dünyanın haberleri her gün: iki kaynakla doğrulanmış olgular, ayrı Corvus bakışı ve haftalık sayı.</description>
 <language>tr-TR</language>
 <item>
-<title>Anthropic’e de saldırı girişimi: şirket engellediğini açıkladı</title>
+<title>Litvanya’nın e-devlet kapısından 2,9 milyon hesabın verisi çalındı, siber alarm en üst düzeyde</title>
+<link>https://corvuscollective.co/haber/gunluk/litvanya-e-devlet-kapisi-hesap-verileri-calindi/</link>
+<guid isPermaLink="true">https://corvuscollective.co/haber/gunluk/litvanya-e-devlet-kapisi-hesap-verileri-calindi/</guid>
+<pubDate>Sat, 02 Jan 2027 15:45:00 GMT</pubDate>
+<description>Hesapların 2,7 milyonu gerçek kişilere, 200 bini tüzel kişilere ait. Saldırganlar sisteme Litvanya Jeoloji Kurumu’nun ağından ulaştı; yaklaşık 200 bin banka hesap numarası da sızdı.</description>
+</item>
+<item>
+<title>Anthropic’e de saldırdılar; CEO’su ele geçirilmediklerini söylüyor, şansın payını hatırlatıyor</title>
 <link>https://corvuscollective.co/haber/gunluk/anthropic-de-saldiri-girisimi-engelledi/</link>
 <guid isPermaLink="true">https://corvuscollective.co/haber/gunluk/anthropic-de-saldiri-girisimi-engelledi/</guid>
 <pubDate>Sat, 02 Jan 2027 05:59:00 GMT</pubDate>
-<description>Gemini kodlarının çalındığı duyurulduktan sonra Anthropic de kendi sistemlerine yönelik saldırı denemelerini engellediğini söylüyor.</description>
+<description>Dario Amodei ele geçirilmediklerini, ama güvenliklerinin çok daha güçlenmesi gerektiğini söylüyor; hiçbir şeyin çalınmadığı bilgisi Reuters’ın adını vermediği bir kaynağa dayanıyor.</description>
 </item>
 <item>
 <title>Altı Avrupa ülkesinde bankalar çevrim içi hizmetleri kıstı</title>
 <link>https://corvuscollective.co/haber/gunluk/alti-avrupa-ulkesinde-bankalar-cevrim-ici-hizmetleri-kisti/</link>
 <guid isPermaLink="true">https://corvuscollective.co/haber/gunluk/alti-avrupa-ulkesinde-bankalar-cevrim-ici-hizmetleri-kisti/</guid>
 <pubDate>Sat, 02 Jan 2027 05:58:00 GMT</pubDate>
-<description>Son iki haftada altı ülkede bankalar dijital kanallarını kısıtladı; Hollanda’da ödemeler aksadı, İtalya’da yaklaşık beş milyon müşteri bankacılığa erişemedi.</description>
+<description>En az 18 banka hizmet kıstı: Hollanda’da sosyal yardım ödemeleri aksadı, İtalya’da yaklaşık beş milyon müşteri çevrim içi bankacılığa erişemedi.</description>
 </item>
 <item>
 <title>OpenAI, Google ve Meta artık kritik yapay zekâ olaylarını 72 saat içinde New York’a bildirmek zorunda</title>

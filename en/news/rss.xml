@@ -7,18 +7,25 @@
 <description>News from AI, technology, cybersecurity and the digital world every day: facts checked against two sources, a separate Corvus view and a weekly issue.</description>
 <language>en</language>
 <item>
-<title>Anthropic also faced hacking attempts and says it blocked them</title>
+<title>Data from 2.9 million accounts stolen from Lithuania’s e-government gateway; cyber alert at highest level</title>
+<link>https://corvuscollective.co/en/news/daily/lithuania-e-government-gateway-account-data-stolen/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/lithuania-e-government-gateway-account-data-stolen/</guid>
+<pubDate>Sat, 02 Jan 2027 15:45:00 GMT</pubDate>
+<description>Of the accounts, 2.7 million belong to individuals and 200,000 to legal entities. The attackers got in through the Lithuanian Geological Survey’s network; about 200,000 bank account numbers also leaked.</description>
+</item>
+<item>
+<title>Hackers targeted Anthropic too; CEO says it was not compromised, but luck can play a big part</title>
 <link>https://corvuscollective.co/en/news/daily/anthropic-also-faced-attacks-says-blocked/</link>
 <guid isPermaLink="true">https://corvuscollective.co/en/news/daily/anthropic-also-faced-attacks-says-blocked/</guid>
 <pubDate>Sat, 02 Jan 2027 05:59:00 GMT</pubDate>
-<description>After news of stolen Gemini code at Google, Anthropic turned out to have faced similar attack attempts too; the company says it stopped them.</description>
+<description>Dario Amodei says Anthropic was not compromised but its security must get much stronger; the claim that nothing was stolen comes from a source Reuters did not name.</description>
 </item>
 <item>
 <title>Six European countries see banks pull back online services</title>
 <link>https://corvuscollective.co/en/news/daily/six-european-countries-see-banks-pull-back-online-services/</link>
 <guid isPermaLink="true">https://corvuscollective.co/en/news/daily/six-european-countries-see-banks-pull-back-online-services/</guid>
 <pubDate>Sat, 02 Jan 2027 05:58:00 GMT</pubDate>
-<description>Over two weeks, banks across six countries pulled back digital channels; Dutch payments stalled and about five million Italian customers lost online banking access.</description>
+<description>At least 18 banks cut back services: Dutch welfare payments stalled and about five million Italian customers lost online banking access.</description>
 </item>
 <item>
 <title>OpenAI, Google and Meta must now report critical AI safety incidents to New York within 72 hours</title>
