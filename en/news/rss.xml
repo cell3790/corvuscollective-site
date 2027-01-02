@@ -7,6 +7,20 @@
 <description>News from AI, technology, cybersecurity and the digital world every day: facts checked against two sources, a separate Corvus view and a weekly issue.</description>
 <language>en</language>
 <item>
+<title>Anthropic also faced hacking attempts and says it blocked them</title>
+<link>https://corvuscollective.co/en/news/daily/anthropic-also-faced-attacks-says-blocked/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/anthropic-also-faced-attacks-says-blocked/</guid>
+<pubDate>Sat, 02 Jan 2027 05:59:00 GMT</pubDate>
+<description>After news of stolen Gemini code at Google, Anthropic turned out to have faced similar attack attempts too; the company says it stopped them.</description>
+</item>
+<item>
+<title>Six European countries see banks pull back online services</title>
+<link>https://corvuscollective.co/en/news/daily/six-european-countries-see-banks-pull-back-online-services/</link>
+<guid isPermaLink="true">https://corvuscollective.co/en/news/daily/six-european-countries-see-banks-pull-back-online-services/</guid>
+<pubDate>Sat, 02 Jan 2027 05:58:00 GMT</pubDate>
+<description>Over two weeks, banks across six countries pulled back digital channels; Dutch payments stalled and about five million Italian customers lost online banking access.</description>
+</item>
+<item>
 <title>OpenAI, Google and Meta must now report critical AI safety incidents to New York within 72 hours</title>
 <link>https://corvuscollective.co/en/news/daily/new-york-raise-act-72-hour-ai-incident-reporting/</link>
 <guid isPermaLink="true">https://corvuscollective.co/en/news/daily/new-york-raise-act-72-hour-ai-incident-reporting/</guid>
@@ -214,7 +228,7 @@
 <link>https://corvuscollective.co/en/news/daily/michael-dell-compares-skydive-quick-write-to-the-mouse/</link>
 <guid isPermaLink="true">https://corvuscollective.co/en/news/daily/michael-dell-compares-skydive-quick-write-to-the-mouse/</guid>
 <pubDate>Mon, 21 Dec 2026 12:35:00 GMT</pubDate>
-<description>Michael Dell, who runs Dell, called Skydive and Quick Write the biggest shift in everyday computer use since the mouse was invented.</description>
+<description>Michael Dell, who runs Dell, called ChatGPT’s Skydive and Claude’s Quick Write the biggest shift in everyday computer use since the mouse was invented.</description>
 </item>
 <item>
 <title>OpenAI’s chip-tuning agents wrote poems, planned a wedding and trained a tiny model</title>
@@ -347,7 +361,7 @@
 <link>https://corvuscollective.co/en/news/daily/ios-27-4-beta-1-safari-visual-search-siri-voices/</link>
 <guid isPermaLink="true">https://corvuscollective.co/en/news/daily/ios-27-4-beta-1-safari-visual-search-siri-voices/</guid>
 <pubDate>Thu, 17 Dec 2026 08:12:00 GMT</pubDate>
-<description>iOS 27.4 beta 1 is in developers’ hands, bringing photo-based search to Safari and pace and expressiveness controls to Siri AI voices in three more English accents.</description>
+<description>Apple’s iOS 27.4 beta 1 is in developers’ hands, bringing photo-based search to Safari and pace and expressiveness controls to Siri AI voices in three more English accents.</description>
 </item>
 <item>
 <title>Apple puts Siri Recap and Live Rewind for Apple Watch on hold</title>
@@ -431,7 +445,7 @@
 <link>https://corvuscollective.co/en/news/daily/adu-data-breach-two-accounts-student-records/</link>
 <guid isPermaLink="true">https://corvuscollective.co/en/news/daily/adu-data-breach-two-accounts-student-records/</guid>
 <pubDate>Sun, 13 Dec 2026 13:07:00 GMT</pubDate>
-<description>KVKK announced that unauthorized parties reached data on students, graduates and applicants at Aydın Adnan Menderes University, and the number of affected people is still unknown.</description>
+<description>KVKK announced a data breach in which unauthorized parties reached data on students, graduates and applicants at Aydın Adnan Menderes University, and the number of affected people is still unknown.</description>
 </item>
 <item>
 <title>Palo Alto Firewalls Face Live Attacks Through a SAML Bug</title>

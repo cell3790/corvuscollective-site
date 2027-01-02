@@ -57,6 +57,8 @@
 - [ChatGPT, Gemini ve Claude: eğitimi kapatma ve saklama süresi](https://corvuscollective.co/haber/rehber/yapay-zeka-sohbet-verisi-egitim-kapatma-saklama-suresi/): Sohbetlerinizin model eğitiminde kullanılmasını kapatma adımları ve ayar kapalıyken ChatGPT, Gemini ve Claude'un veriyi ne kadar tuttuğu.
 
 ## Haber
+- [Anthropic’e de saldırı girişimi: şirket engellediğini açıkladı](https://corvuscollective.co/haber/gunluk/anthropic-de-saldiri-girisimi-engelledi/)
+- [Altı Avrupa ülkesinde bankalar çevrim içi hizmetleri kıstı](https://corvuscollective.co/haber/gunluk/alti-avrupa-ulkesinde-bankalar-cevrim-ici-hizmetleri-kisti/)
 - [OpenAI, Google ve Meta artık kritik yapay zekâ olaylarını 72 saat içinde New York’a bildirmek zorunda](https://corvuscollective.co/haber/gunluk/new-york-raise-yasasi-72-saat/)
 - [Virginia siber tehditler nedeniyle 31 Aralık’ta olağanüstü hal ilan etti, Ulusal Muhafız göreve çağrıldı](https://corvuscollective.co/haber/gunluk/virginia-siber-tehdit-olaganustu-hal/)
 - [SpaceX, Grok için Claude’dan mı yararlandı? NYT’nin iddiası](https://corvuscollective.co/haber/gunluk/spacex-grok-claude-nyt-iddiasi/)
@@ -260,6 +262,8 @@
 - [AI product photography: from phone shot to studio look](https://corvuscollective.co/en/news/guides/ai-product-photography/): AI product photos from a phone shot: light and angles, prompts that change only the background, shiny items, large batches and marketplace rules.
 - [Fake job interview? How to check a coding test repo safely](https://corvuscollective.co/en/news/guides/fake-job-interview-coding-test-check-repo-safely/): Files to read before running a recruiter's GitHub project, the VS Code and npm settings that matter, and what to do if you already ran it.
 - [Turn off AI training in ChatGPT, Gemini and Claude: what stays](https://corvuscollective.co/en/news/guides/turn-off-ai-training-chat-retention-chatgpt-gemini-claude/): How to stop your chats being used for model training, and how long ChatGPT, Gemini and Claude still keep them once the setting is off.
+- [Anthropic also faced hacking attempts and says it blocked them](https://corvuscollective.co/en/news/daily/anthropic-also-faced-attacks-says-blocked/)
+- [Six European countries see banks pull back online services](https://corvuscollective.co/en/news/daily/six-european-countries-see-banks-pull-back-online-services/)
 - [OpenAI, Google and Meta must now report critical AI safety incidents to New York within 72 hours](https://corvuscollective.co/en/news/daily/new-york-raise-act-72-hour-ai-incident-reporting/)
 - [Virginia declared a state of emergency over cyber threats on 31 December and activated the National Guard](https://corvuscollective.co/en/news/daily/virginia-state-of-emergency-cyber-threats/)
 - [SpaceX and Claude: NYT says Grok drew on Anthropic models](https://corvuscollective.co/en/news/daily/spacex-grok-claude-nyt-claim/)

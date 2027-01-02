@@ -7,6 +7,20 @@
 <description>Yapay zekâ, teknoloji, siber güvenlik ve dijital dünyanın haberleri her gün: iki kaynakla doğrulanmış olgular, ayrı Corvus bakışı ve haftalık sayı.</description>
 <language>tr-TR</language>
 <item>
+<title>Anthropic’e de saldırı girişimi: şirket engellediğini açıkladı</title>
+<link>https://corvuscollective.co/haber/gunluk/anthropic-de-saldiri-girisimi-engelledi/</link>
+<guid isPermaLink="true">https://corvuscollective.co/haber/gunluk/anthropic-de-saldiri-girisimi-engelledi/</guid>
+<pubDate>Sat, 02 Jan 2027 05:59:00 GMT</pubDate>
+<description>Gemini kodlarının çalındığı duyurulduktan sonra Anthropic de kendi sistemlerine yönelik saldırı denemelerini engellediğini söylüyor.</description>
+</item>
+<item>
+<title>Altı Avrupa ülkesinde bankalar çevrim içi hizmetleri kıstı</title>
+<link>https://corvuscollective.co/haber/gunluk/alti-avrupa-ulkesinde-bankalar-cevrim-ici-hizmetleri-kisti/</link>
+<guid isPermaLink="true">https://corvuscollective.co/haber/gunluk/alti-avrupa-ulkesinde-bankalar-cevrim-ici-hizmetleri-kisti/</guid>
+<pubDate>Sat, 02 Jan 2027 05:58:00 GMT</pubDate>
+<description>Son iki haftada altı ülkede bankalar dijital kanallarını kısıtladı; Hollanda’da ödemeler aksadı, İtalya’da yaklaşık beş milyon müşteri bankacılığa erişemedi.</description>
+</item>
+<item>
 <title>OpenAI, Google ve Meta artık kritik yapay zekâ olaylarını 72 saat içinde New York’a bildirmek zorunda</title>
 <link>https://corvuscollective.co/haber/gunluk/new-york-raise-yasasi-72-saat/</link>
 <guid isPermaLink="true">https://corvuscollective.co/haber/gunluk/new-york-raise-yasasi-72-saat/</guid>
@@ -214,7 +228,7 @@
 <link>https://corvuscollective.co/haber/gunluk/michael-dell-skydive-quick-write-fare-kiyasi/</link>
 <guid isPermaLink="true">https://corvuscollective.co/haber/gunluk/michael-dell-skydive-quick-write-fare-kiyasi/</guid>
 <pubDate>Mon, 21 Dec 2026 12:35:00 GMT</pubDate>
-<description>Dell’in başındaki Michael Dell, Skydive ile Quick Write’ı farenin icadından bu yana bilgisayar kullanımında yaşanan en büyük değişim olarak niteledi.</description>
+<description>Dell’in başındaki Michael Dell, ChatGPT Skydive ile Claude Quick Write’ı farenin icadından bu yana bilgisayar kullanımında yaşanan en büyük değişim olarak niteledi.</description>
 </item>
 <item>
 <title>OpenAI’ın çip ajanları şiir yazdı, düğün planladı ve küçük bir dil modeli eğitti</title>
@@ -347,7 +361,7 @@
 <link>https://corvuscollective.co/haber/gunluk/ios-27-4-beta-1-safari-gorsel-arama-siri-sesleri/</link>
 <guid isPermaLink="true">https://corvuscollective.co/haber/gunluk/ios-27-4-beta-1-safari-gorsel-arama-siri-sesleri/</guid>
 <pubDate>Thu, 17 Dec 2026 08:12:00 GMT</pubDate>
-<description>iOS 27.4 beta 1 geliştiricilerin elinde: Safari fotoğraf ve dosyayla arama yapıyor, Siri AI sesleri üç yeni İngilizce varyantta hız ve ifade ayarı alıyor.</description>
+<description>Apple’ın iOS 27.4 beta 1 sürümü geliştiricilerin elinde: Safari fotoğraf ve dosyayla arama yapıyor, Siri AI sesleri üç yeni İngilizce varyantta hız ve ifade ayarı alıyor.</description>
 </item>
 <item>
 <title>Apple, Apple Watch için hazırladığı Siri Recap ve Live Rewind’i beklemeye aldı</title>
@@ -431,7 +445,7 @@
 <link>https://corvuscollective.co/haber/gunluk/adu-veri-ihlali-iki-hesap-ogrenci-kayitlari/</link>
 <guid isPermaLink="true">https://corvuscollective.co/haber/gunluk/adu-veri-ihlali-iki-hesap-ogrenci-kayitlari/</guid>
 <pubDate>Sun, 13 Dec 2026 13:07:00 GMT</pubDate>
-<description>KVKK, Aydın Adnan Menderes Üniversitesi kayıtlarına yetkisiz erişildiğini duyurdu; öğrenciler, mezunlar ve adaylar kapsamda, etkilenen toplam kişi sayısı ise henüz belli değil.</description>
+<description>KVKK, Aydın Adnan Menderes Üniversitesi’nin veri ihlali bildirimini duyurdu: kayıtlara yetkisiz erişildi; öğrenciler, mezunlar ve adaylar kapsamda, etkilenen toplam kişi sayısı ise henüz belli değil.</description>
 </item>
 <item>
 <title>Palo Alto güvenlik duvarlarında SAML açığı canlı saldırı altında</title>
